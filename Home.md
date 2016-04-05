@@ -2,7 +2,7 @@
 
 ##Planning
 ###Meeting Agendas
-* [2016-04-20](https://github.com/fsulib/DPLAhub/wiki/2016-04-20-Agenda)
+* [2016-04-19](https://github.com/fsulib/DPLAhub/wiki/2016-04-19-Agenda)
 
 ###Meeting Notes
 
