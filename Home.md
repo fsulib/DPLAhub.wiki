@@ -7,4 +7,4 @@
 ###Meeting Notes
 
 ##Documentation
-* [Metadata Aggregation Technology Survey](https://github.com/fsulib/DPLAhub/wiki/AggregationTechReview)
+* [Metadata Aggregation Technology Survey](https://github.com/fsulib/DPLAhub/wiki/AggregatorTechReview)
