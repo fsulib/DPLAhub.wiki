@@ -16,13 +16,13 @@
 ####Heiðrun
 * [wiki](https://digitalpubliclibraryofamerica.atlassian.net/wiki/display/TECH/Heidrun)
 * [github](https://github.com/dpla/heidrun)
-    ##### KriKri
+* KriKri
     * [github](https://github.com/dpla/KriKri)
 
 ####NCDHC
 * [github](https://github.com/ncdhc)
-##### DPLA Precheck
-##### Aggregation Tools
+* DPLA Precheck
+* Aggregation Tools
 
 ####Pionier
 DLF
@@ -39,4 +39,4 @@ DLF
 ####LIDO
 * [homepage](http://network.icom.museum/cidoc/working-groups/lido/what-is-lido/)
 OAI-like schema for Museums
-> LIDO is an XML harvesting schema. The schema is intended for delivering metadata, for use in a variety of online services, from an organization’s online collections database to portals of aggregated resources, as well as exposing, sharing and connecting data on the web. It is not intended to be used as a basis for a collection management system or to support loan and acquisition activities.
+>LIDO is an XML harvesting schema. The schema is intended for delivering metadata, for use in a variety of online services, from an organization’s online collections database to portals of aggregated resources, as well as exposing, sharing and connecting data on the web. It is not intended to be used as a basis for a collection management system or to support loan and acquisition activities.
