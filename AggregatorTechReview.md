@@ -1,42 +1,45 @@
-##Metadata Aggregation Technology Review
+## Metadata Aggregation Technology Review
 2016-04-19
 
-###Steps
+### Steps
 * Ingest
 * Cleanup
 * Push to DPLA
 
-###Tools
+### Tools
 
-####RepoX
+#### RepoX
 * [homepage](http://repox.sysresearch.org/)
 * [github](https://github.com/europeana/REPOX)
 * [user manual](http://www.europeanaconnect.eu/documents/01a_Europeana_OAI_PMH_APPENDIX_User%20Manual.pdf)
 
-####Heiðrun
+#### Heiðrun
 * [wiki](https://digitalpubliclibraryofamerica.atlassian.net/wiki/display/TECH/Heidrun)
 * [github](https://github.com/dpla/heidrun)
-* KriKri
+
+##### KriKri
     * [github](https://github.com/dpla/KriKri)
 
-####NCDHC
+#### NCDHC
 * [github](https://github.com/ncdhc)
 * DPLA Precheck
 * Aggregation Tools
 
-####Pionier
+#### Pionier
 DLF
 
-####MINT
+#### MINT
 * [The MINT ingestion platform (autodownload)](http://www.athenaplus.eu/getFile.php?id=271)
 
-####OAI Libraries
+#### OAI Libraries
 * OAICat (OCLC)
 * Celestial (Perl)
 * OAIBiblio (PHP)
 * pyoai (Python)
 
-####LIDO
+#### LIDO
 * [homepage](http://network.icom.museum/cidoc/working-groups/lido/what-is-lido/)
+
 OAI-like schema for Museums
->LIDO is an XML harvesting schema. The schema is intended for delivering metadata, for use in a variety of online services, from an organization’s online collections database to portals of aggregated resources, as well as exposing, sharing and connecting data on the web. It is not intended to be used as a basis for a collection management system or to support loan and acquisition activities.
+
+> LIDO is an XML harvesting schema. The schema is intended for delivering metadata, for use in a variety of online services, from an organization’s online collections database to portals of aggregated resources, as well as exposing, sharing and connecting data on the web. It is not intended to be used as a basis for a collection management system or to support loan and acquisition activities.
