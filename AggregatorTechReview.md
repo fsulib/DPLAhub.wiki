@@ -27,17 +27,15 @@
 
 ##### Aggregation Tools
 
-#### Pionier
-DLF
-
 #### MINT
 * [The MINT ingestion platform (autodownload)](http://www.athenaplus.eu/getFile.php?id=271)
 
-#### OAI Libraries
+#### Aggregators
 * OAICat (OCLC)
 * Celestial (Perl)
 * OAIBiblio (PHP)
 * pyoai (Python)
+* Pioner (DLF)
 
 #### LIDO
 * [homepage](http://network.icom.museum/cidoc/working-groups/lido/what-is-lido/)
