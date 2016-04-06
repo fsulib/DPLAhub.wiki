@@ -18,12 +18,14 @@
 * [github](https://github.com/dpla/heidrun)
 
 ##### KriKri
-    * [github](https://github.com/dpla/KriKri)
+* [github](https://github.com/dpla/KriKri)
 
 #### NCDHC
 * [github](https://github.com/ncdhc)
-* DPLA Precheck
-* Aggregation Tools
+
+##### DPLA Precheck
+
+##### Aggregation Tools
 
 #### Pionier
 DLF
