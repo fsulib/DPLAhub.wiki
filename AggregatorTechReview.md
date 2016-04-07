@@ -27,6 +27,13 @@
 
 ##### Aggregation Tools
 
+#### MOAI
+* [homepage](http://moai.infrae.com/)
+* [github](https://github.com/infrae/moai)
+
+#### Public Knowledge Project - Open Harvester Systems
+* [homepage](https://pkp.sfu.ca/ohs/)
+
 #### MINT
 * [The MINT ingestion platform (autodownload)](http://www.athenaplus.eu/getFile.php?id=271)
 
