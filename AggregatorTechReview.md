@@ -13,6 +13,8 @@
 * [github](https://github.com/europeana/REPOX)
 * [user manual](http://www.europeanaconnect.eu/documents/01a_Europeana_OAI_PMH_APPENDIX_User%20Manual.pdf)
 
+Written in Java. Any machine with a Java Virtual Machine (JRE or JDK) can run it.
+
 #### Heiðrun
 * [wiki](https://digitalpubliclibraryofamerica.atlassian.net/wiki/display/TECH/Heidrun)
 * [github](https://github.com/dpla/heidrun)
@@ -33,6 +35,14 @@
 
 #### Public Knowledge Project - Open Harvester Systems
 * [homepage](https://pkp.sfu.ca/ohs/)
+
+    _Server Requirements_
+	* PHP >= 4.2.x (including PHP 5.x); Microsoft IIS requires PHP 5.x
+	* MySQL >= 3.23.23 (including MySQL 4.x/5.x) or PostgreSQL >= 7.1
+	  (including PostgreSQL 8.x)
+	* Apache >= 1.3.2x or >= 2.0.4x or Microsoft IIS 6 (untested)
+	* Operating system: Any OS that supports the above software, including
+	  Linux, BSD, Solaris, Mac OS X, Windows
 
 #### MINT
 * [The MINT ingestion platform (autodownload)](http://www.athenaplus.eu/getFile.php?id=271)
