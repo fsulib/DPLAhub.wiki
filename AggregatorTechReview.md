@@ -17,19 +17,19 @@ Written in Java. Any machine with a Java Virtual Machine =< 6 (JRE or JDK) can r
 
 Ingests & exports can be scheduled. Email alerts avaible for some event triggers. Visual schema mapper to build XSL transformations.
 
-    Supported metadata types for ingest:
-        * ESE
-        * ISO2709
-        * MarcXchange
-        * TEL-AP
-        * OAI_DC
-        * other _(??)_
+Supported metadata types for ingest:
+    * ESE
+    * ISO2709
+    * MarcXchange
+    * TEL-AP
+    * OAI_DC
+    * other _(??)_
         
-    Retreival methods:
-        * FTP
-        * HTTP
-        * OAI-PMH
-        * Z39.50
+Retreival methods:
+    * FTP
+    * HTTP
+    * OAI-PMH
+    * Z39.50
 
 #### Heiðrun
 * [wiki](https://digitalpubliclibraryofamerica.atlassian.net/wiki/display/TECH/Heidrun)
@@ -39,7 +39,7 @@ Ingests & exports can be scheduled. Email alerts avaible for some event triggers
 
 Ruby on Rails application utilizing Krikri. Interacts with the Apache Marmotta triplestore usinging rdf-marmotta. Apache Solr for indexing, Blacklight for display, Apache Jetty for server virtualization.
 
-    ##### KriKri
+##### KriKri
     * [github](https://github.com/dpla/KriKri)
 
     > [A] Ruby gem for metadata harvesting, mapping, and enrichment.
