@@ -13,23 +13,23 @@
 * [github](https://github.com/europeana/REPOX)
 * [user manual](http://www.europeanaconnect.eu/documents/01a_Europeana_OAI_PMH_APPENDIX_User%20Manual.pdf)
 
-Written in Java. Any machine with a Java Virtual Machine =< 6 (JRE or JDK) can run it. Available as a single install package. Administration occurs through a virtual (Jetty) web server.
+Written in Java. Any machine with a Java Virtual Machine >= 6 (JRE or JDK) can run it. Available as a single install package. Administration occurs through a virtual (Jetty) web server.
 
 Ingests & exports can be scheduled. Email alerts avaible for some event triggers. Visual schema mapper to build XSL transformations.
 
 Supported metadata types for ingest:
-    * ESE
-    * ISO2709
-    * MarcXchange
-    * TEL-AP
-    * OAI_DC
-    * other _(??)_
+* ESE
+* ISO2709
+* MarcXchange
+* TEL-AP
+* OAI_DC
+* other _(??)_
         
 Retreival methods:
-    * FTP
-    * HTTP
-    * OAI-PMH
-    * Z39.50
+* FTP
+* HTTP
+* OAI-PMH
+* Z39.50
 
 #### Heiðrun
 * [wiki](https://digitalpubliclibraryofamerica.atlassian.net/wiki/display/TECH/Heidrun)
@@ -40,16 +40,26 @@ Retreival methods:
 Ruby on Rails application utilizing Krikri. Interacts with the Apache Marmotta triplestore usinging rdf-marmotta. Apache Solr for indexing, Blacklight for display, Apache Jetty for server virtualization.
 
 ##### KriKri
-    * [github](https://github.com/dpla/KriKri)
+* [github](https://github.com/dpla/KriKri)
 
-    > [A] Ruby gem for metadata harvesting, mapping, and enrichment.
+> [A] Ruby gem for metadata harvesting, mapping, and enrichment.
 
 #### NCDHC
 * [github](https://github.com/ncdhc)
 
 ##### DPLA Precheck
 
+Tool built on slightly extended PHP 5. Allows hub submitters to "preview their content after the Hub has normalized it for submission to the DPLA." Slight configuration required for use.
+
 ##### Aggregation Tools
+* [wiki](https://github.com/ncdhc/dpla-aggregation-tools/wiki)
+
+Suite of tools built on slightly extended PHP 5.
+
+    These tools help staff evaluate incoming Dublin Core feeds in three ways:
+    * Displaying data that is mapped to each of the simple Dublin Core fields [DC MAPPING CHECKER]
+    * Displaying the frequency of terms in each simple Dublin Core fields [DC FACET VIEWER]
+    * Displaying records that are missing DPLA "required" fields [REQUIRED DATA CHECKER]
 
 #### MOAI
 * [homepage](http://moai.infrae.com/)
