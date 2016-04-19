@@ -39,6 +39,8 @@ Retreival methods:
 
 Ruby on Rails application utilizing Krikri. Interacts with the Apache Marmotta triplestore usinging rdf-marmotta. Apache Solr for indexing, Blacklight for display, Apache Jetty for server virtualization.
 
+Seems really tied to Hydra implementations (i.e. borrowing Hydra-fedora & hydra heads for storage & display).
+
 ##### KriKri
 * [github](https://github.com/dpla/KriKri)
 
@@ -46,6 +48,8 @@ Ruby on Rails application utilizing Krikri. Interacts with the Apache Marmotta t
 
 #### NCDHC
 * [github](https://github.com/ncdhc)
+
+Two stand alone web-interfaces for pre & post-harvest quality checking by contributers to service hubs.
 
 ##### DPLA Precheck
 
@@ -64,6 +68,10 @@ Suite of tools built on slightly extended PHP 5.
 #### MOAI
 * [homepage](http://moai.infrae.com/)
 * [github](https://github.com/infrae/moai)
+
+> MOAI has some interesting features not found in most OAI servers. Besides serving OAI, it can also harvest OAI. This makes it possible for MOAI to work as a pipe, where the OAI data can be reconfigured, cached, and enriched while it passes through the MOAI processing.
+
+OAI server & harvester written in Python. Currently interaction is through a pretty low-level (command line vs. GUI).
 
 #### Public Knowledge Project - Open Harvester Systems
 * [homepage](https://pkp.sfu.ca/ohs/)
