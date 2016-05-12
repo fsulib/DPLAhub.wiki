@@ -6,6 +6,7 @@
 ####Governence
 ####Partnership
 ####Technology
+* [REPOX investigations](https://github.com/fsulib/DPLAhub/wiki/REPOXinvestigations)
 ####Metadata
 ####Content
 ####Service and outreach
@@ -19,3 +20,4 @@
 
 ##Documentation
 * [Metadata Aggregation Technology Survey](https://github.com/fsulib/DPLAhub/wiki/AggregatorTechReview)
+* [REPOX investigations](https://github.com/fsulib/DPLAhub/wiki/REPOXinvestigations)
