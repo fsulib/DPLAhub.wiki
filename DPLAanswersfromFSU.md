@@ -13,14 +13,14 @@ FSU answers for DPLA application
     1. How will you go about getting buy-in for your hub on the following issues. Who will perform this work? What will the workflow look like? (Please respond separately to each bullet point):
         * Metadata remediation, e.g., corrections to errors in partners' data or adding missing values to DPLA-required metadata fields, and
             
-            > _Test strategies with our own stuff & with early reional hubs_
+            > Test strategies with our own stuff & with early regional hubs. From there were can ID common problems and work towards educating current contributers & future contributers. There will likely be an aspect of customizing remediation for every contributor, but large problems can be addressed through regional education. _Role for regional partners (??) PLAN, etc._
         * Rights re-labeling and enhancement (for more information see Recommendations for standardized international rights statements: http://dp.la/info/2015/05/11/the-principles-for-establishing-international-interoperable-rights-statements/)
             
             
-            > _RightsStatements.org retroactive fix_
+            > _RightsStatements.org retroactive fix_ Ditto to above, after we figure out how to apply RightsStatements.org locally.
     2. In which metadata standard do you anticipate delivering your data to DPLA? (Preferred standards are Qualified Dublin Core, MODS, or MARC XML, or the DPLA metadata application profile.)
         
-        > _MODS_
+        > MODS
     3. What, if any, metadata remediation has been done on your current collections? (Examples: formatted all dates consistently, expressed fields across collections in the same way, spelling and grammar error clean up, added geographic information, such as latitude and longitude values.)
         
         > `mods:physicalLocation` added to every record. Some rights statement standardization. `mods:geographicCode` being added to all new records (beginning 2015). 
