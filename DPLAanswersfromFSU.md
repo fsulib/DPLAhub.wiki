@@ -23,7 +23,7 @@ FSU answers for DPLA application
         > MODS
     3. What, if any, metadata remediation has been done on your current collections? (Examples: formatted all dates consistently, expressed fields across collections in the same way, spelling and grammar error clean up, added geographic information, such as latitude and longitude values.)
         
-        > `mods:physicalLocation` added to every record. Some rights statement standardization. `mods:geographicCode` being added to all new records (beginning 2015). 
+        > `mods:physicalLocation` added to every record. Some rights statement standardization. `mods:geographicCode` containing TGN codes being added to all new records (beginning 2015). 
 
 
 6. **Content** _lead: Krystal_
