@@ -25,4 +25,5 @@
 ## Service/Outreach 
 * Not doing too much of this yet since still working on the main issues
 * 1st “extra” they want to offer however is metadata remediation to partners. They are created a shared metadata profile to share with partners as well as creating documentation and getting training to sub-hub metadata “experts” so they can also help partners in metadata clean-up and mapping as needed.
+
 FYI: They have not harvested to DPLA yet; review process of metadata has taken much longer than expended on both Michigan’s and DPLA’s sides. Kayla thinks the end might be in sight though (or at least the hard part might almost be done even if there is still a lot to be done before their materials get into DPLA)
