@@ -10,7 +10,10 @@
 ####Technology
 * [REPOX investigations](https://github.com/fsulib/DPLAhub/wiki/REPOXinvestigations)
 
-####Metadata
+####[Metadata](https://github.com/fsulib/DPLAhub/wiki/Metadata)
+* [Resources](http://exampl.com)
+* [Meetings](http://exampl.com)
+
 ####Content
 ####Service and outreach
 ###Meeting Agendas
