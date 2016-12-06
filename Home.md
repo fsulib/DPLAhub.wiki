@@ -11,8 +11,8 @@
 * [REPOX investigations](https://github.com/fsulib/DPLAhub/wiki/REPOXinvestigations)
 
 ####[Metadata](https://github.com/fsulib/DPLAhub/wiki/Metadata)
-* [Resources](http://exampl.com)
-* [Meetings](http://exampl.com)
+* [Resources](https://github.com/fsulib/DPLAhub/wiki/Metadata#resources)
+* [Meetings](https://github.com/fsulib/DPLAhub/wiki/Metadata#meetings)
 
 ####Content
 ####Service and outreach

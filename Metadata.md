@@ -2,4 +2,19 @@
 
 ##Resources
 
+###DPLA
+* [An introduction to the DPLA Metadata Model](https://dp.la/info/wp-content/uploads/2015/03/Intro_to_DPLA_metadata_model.pdf)
+* [MAPv4](http://dp.la/info/wp-content/uploads/2015/03/MAPv4.pdf)
+* [Other DPLA Metadata docs](https://digitalpubliclibraryofamerica.atlassian.net/wiki/display/CT/Metadata+resources)
+
+###Florida
+
+###Github repos
+* [NC Digital Heritage Center](https://github.com/ncdhc)
+* [Empire State Digital Network](https://github.com/ESDNhub)
+* [Digital Commonwealth](https://github.com/boston-library)
+* [PyLD](https://github.com/digitalbazaar/pyld)
+* [RDFLib-jsonld](https://github.com/RDFLib/rdflib-jsonld)
+
 ##Meetings
+* [_planned_](http://example.com)
