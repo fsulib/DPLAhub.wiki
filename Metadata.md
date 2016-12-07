@@ -8,6 +8,7 @@
 * [Other DPLA Metadata docs](https://digitalpubliclibraryofamerica.atlassian.net/wiki/display/CT/Metadata+resources)
 
 ###Florida
+* [FSU MODS to MAPv4](https://docs.google.com/spreadsheets/d/1kttxc1pkgKNv3zrkrjm3dI4Z-Elz2NwC_Gy9rueoNaM/edit?usp=sharing)
 
 ###Github repos
 * [NC Digital Heritage Center](https://github.com/ncdhc)
