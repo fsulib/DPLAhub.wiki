@@ -17,5 +17,8 @@
 * [PyLD](https://github.com/digitalbazaar/pyld)
 * [RDFLib-jsonld](https://github.com/RDFLib/rdflib-jsonld)
 
+###Other
+* [Europeana REPOX User Manual](http://www.europeanaconnect.eu/documents/01a_Europeana_OAI_PMH_APPENDIX_User%20Manual.pdf)
+
 ##Meetings
 * [2016-12-13](https://github.com/fsulib/DPLAhub/wiki/MDWG2016-12-13)
