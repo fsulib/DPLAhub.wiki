@@ -2,7 +2,7 @@
 [DPLA application](http://bit.ly/DPLA-Service-Hub-App-201502)
 [Florida DPLA Network Application Draft](https://docs.google.com/document/d/1Ag7doHTtsfRZ4ztmQ-0U_1DAFonLKsCXMm1sqY565jU/edit#)
 
-##Planning
+##FL DPLA
 ###Service hub application categories
 ####Staffing
 ####Governence
@@ -16,7 +16,9 @@
 
 ####Content
 ####Service and outreach
-###Meeting Agendas
+
+###Planning Meetings
+####Meeting Agendas
 * [2016-04-19](https://github.com/fsulib/DPLAhub/wiki/2016-04-19-Agenda)
 * [2016-05-13](https://github.com/fsulib/DPLAhub/wiki/2016-05-13-Agenda)
 * [2016-05-19](https://github.com/fsulib/DPLAhub/wiki/2016-05-19-Agenda)
@@ -24,7 +26,7 @@
 * [2016-06-09](https://github.com/fsulib/DPLAhub/wiki/2016-06-09-Agenda)
 * [2016-06-30](https://github.com/fsulib/DPLAhub/wiki/2016-06-30-Agenda)
 
-###Meeting Notes
+####Meeting Notes
 * [2016-04-19](https://github.com/fsulib/DPLAhub/wiki/2016-04-19-Notes)
 * [2016-05-13](https://github.com/fsulib/DPLAhub/wiki/2016-05-13-Notes)
 * [2016-05-19](https://github.com/fsulib/DPLAhub/wiki/2016-05-19-Notes)

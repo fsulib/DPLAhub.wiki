@@ -18,4 +18,4 @@
 * [RDFLib-jsonld](https://github.com/RDFLib/rdflib-jsonld)
 
 ##Meetings
-* [_planned_](http://example.com)
+* [2016-12-13](https://github.com/fsulib/DPLAhub/wiki/MDWG2016-12-13)
