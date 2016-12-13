@@ -5,6 +5,7 @@
 ###DPLA
 * [An introduction to the DPLA Metadata Model](https://dp.la/info/wp-content/uploads/2015/03/Intro_to_DPLA_metadata_model.pdf)
 * [MAPv4](http://dp.la/info/wp-content/uploads/2015/03/MAPv4.pdf)
+* [DPLA MAP 4 Crosswalks](http://bit.ly/dpla-MAP4-crosswalk)
 * [Other DPLA Metadata docs](https://digitalpubliclibraryofamerica.atlassian.net/wiki/display/CT/Metadata+resources)
 
 ###Florida
