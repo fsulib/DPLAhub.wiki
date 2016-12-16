@@ -7,6 +7,9 @@
 * [MAPv4](http://dp.la/info/wp-content/uploads/2015/03/MAPv4.pdf)
 * [DPLA MAP 4 Crosswalks](http://bit.ly/dpla-MAP4-crosswalk)
 * [Other DPLA Metadata docs](https://digitalpubliclibraryofamerica.atlassian.net/wiki/display/CT/Metadata+resources)
+* API Documentation resources
+  * [Object Structure](http://dp.la/info/developers/codex/responses/object-structure/)
+  * [Field Reference](http://dp.la/info/developers/codex/responses/field-reference/)
 
 ###Florida
 * [FSU MODS to MAPv4](https://docs.google.com/spreadsheets/d/1kttxc1pkgKNv3zrkrjm3dI4Z-Elz2NwC_Gy9rueoNaM/edit?usp=sharing)
