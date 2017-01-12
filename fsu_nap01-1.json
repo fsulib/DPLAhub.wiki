@@ -1,0 +1,2559 @@
+[
+  {
+    "sourceResource": {
+      "description": [
+        {
+          "Summary": "Letter explaining the specific expenses of the Dillon Regiment and including some notes at the top about these expenses."
+        }
+      ],
+      "collection": {
+        "name": "French Revolution Collection on Camille Desmoulins, Lucile Duplessis, and Arthur Dillon, 1702-1876",
+        "host": "Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida.",
+        "_:id": "http://purl.fcla.edu/fsu/MSS_2011-0329"
+      },
+      "rights": {
+        "text": "Use of this item is provided for non-commercial, personal, educational, and research use only. Florida State University Libraries is providing access to these materials for educational and research purposes and makes no warranty with regard to their use for other purposes. The written permission of the copyright owners and/or other rights holders (such as holders of publicity and/or privacy rights) is required for distribution, reproduction, or other use of protected items beyond that allowed by fair use or other statutory exemptions (see Title 17, U.S.C.). For information about the copyright and reproduction rights for this item, please contact Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida: https://www.lib.fsu.edu/department/special-collections-archives.",
+        "@id": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      },
+      "title": "Regimental Expense Report, March 9, 1787",
+      "identifier": {
+        "text": "MSS 20110329_b1_s3_i8",
+        "@id": "http://purl.flvc.org/fcla/dt/3180290"
+      },
+      "extent": "1 p.",
+      "publisher": "None",
+      "date": {
+        "begin": "1787",
+        "end": "1787",
+        "displayDate": "1787"
+      },
+      "type": "text",
+      "subject": [
+        {
+          "name": "France--History--18th century",
+          "@id": "http://id.loc.gov/authorities/subjects/sh85051305"
+        }
+      ],
+      "alternative": [
+        "Document for the relief stipend from the Dillon Regiment"
+      ],
+      "genre": {
+        "name": "Letter"
+      },
+      "language": [
+        {
+          "name": "French",
+          "iso_639_3": "fre"
+        }
+      ]
+    },
+    "dataProvider": "Florida State University Libraries",
+    "aggregatedCHO": "#sourceResource",
+    "provider": {
+      "name": "TO BE DETERMINED",
+      "@id": "DPLA provides?"
+    },
+    "@context": "http://api.dp.la/items/context",
+    "isShownAt": "http://purl.flvc.org/fcla/dt/3180290",
+    "preview": "http://fsu.digital.flvc.org/islandora/object/fsu:6630/datastream/TN/view"
+  },
+  {
+    "sourceResource": {
+      "description": [
+        "Response letter written that states how heroic Le Comte de Mirabeau is and argues against Le Comte de Saint-Priest."
+      ],
+      "collection": {
+        "name": "French Revolution Collection on Camille Desmoulins, Lucile Duplessis, and Arthur Dillon, 1702-1876",
+        "host": "Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida.",
+        "_:id": "http://purl.fcla.edu/fsu/MSS_2011-0329"
+      },
+      "type": "text",
+      "creator": [
+        {
+          "name": "Lally-Tolendal, Trophime-Gerard, marquis de 1751-1830",
+          "@id": "http://id.loc.gov/authorities/names/n84005257"
+        }
+      ],
+      "rights": {
+        "text": "Use of this item is provided for non-commercial, personal, educational, and research use only. Florida State University Libraries is providing access to these materials for educational and research purposes and makes no warranty with regard to their use for other purposes. The written permission of the copyright owners and/or other rights holders (such as holders of publicity and/or privacy rights) is required for distribution, reproduction, or other use of protected items beyond that allowed by fair use or other statutory exemptions (see Title 17, U.S.C.). For information about the copyright and reproduction rights for this item, please contact Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida: https://www.lib.fsu.edu/department/special-collections-archives.",
+        "@id": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      },
+      "title": "Observations Du Comte De Lally-Tolendal, Sur La Lettre Ecrite Par M. Le Comte De Mirabeau, Au Comite Des Recheres, Contre M. Le Comte De Saint-Priest, Ministre D'Etat.",
+      "identifier": {
+        "text": "MSS 20110329_b1_s4_ss2",
+        "@id": "http://purl.flvc.org/fcla/dt/3180291"
+      },
+      "extent": "53 p.",
+      "publisher": "None",
+      "contributor": [
+        {
+          "name": "Miguez, Matthew"
+        }
+      ],
+      "subject": [
+        {
+          "name": "Saint-Priest, Marie Joseph Emmanuel Guignard, vicomte de, 1732-1794",
+          "@id": "http://id.loc.gov/authorities/names/nr97013860"
+        },
+        {
+          "name": "Mirabeau, Marie-Emilie de Riquetti, comtesse de, 1754?-1800",
+          "@id": "http://id.loc.gov/authorities/names/n2003077263"
+        },
+        {
+          "name": "Palais-Royal (Paris, France)",
+          "@id": "http://id.loc.gov/authorities/names/n50079445"
+        }
+      ],
+      "alternative": [
+        "Observations of Count Lally-Tolendal, on the letter written by M. Le Comte de Mirabeau"
+      ],
+      "genre": {
+        "name": "Journals"
+      },
+      "language": [
+        {
+          "name": "French"
+        }
+      ]
+    },
+    "dataProvider": "Florida State University Libraries",
+    "aggregatedCHO": "#sourceResource",
+    "provider": {
+      "name": "TO BE DETERMINED",
+      "@id": "DPLA provides?"
+    },
+    "@context": "http://api.dp.la/items/context",
+    "isShownAt": "http://purl.flvc.org/fcla/dt/3180291",
+    "preview": "http://fsu.digital.flvc.org/islandora/object/fsu:6631/datastream/TN/view"
+  },
+  {
+    "sourceResource": {
+      "spatial": [
+        {
+          "_:attribution": "This record contains information from Thesaurus of Geographic Names (TGN)\u00ae which is made available under the ODC Attribution License.",
+          "lat": "30.4333",
+          "long": "-84.2667"
+        },
+        {
+          "_:attribution": "This record contains information from Thesaurus of Geographic Names (TGN)\u00ae which is made available under the ODC Attribution License.",
+          "lat": "-.5",
+          "long": "-91"
+        }
+      ],
+      "collection": {
+        "name": "French Revolution Collection on Camille Desmoulins, Lucile Duplessis, and Arthur Dillon, 1702-1876",
+        "host": "Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida.",
+        "_:id": "http://purl.fcla.edu/fsu/MSS_2011-0329"
+      },
+      "description": [
+        "Rules and regulations for the troops concerning the management of receipts, supplies, lodgings, payment, clothing, etc."
+      ],
+      "title": "Reglement Concernant Les Cadets-Gentilshommes, August 20, 1776",
+      "identifier": {
+        "text": "MSS 20110329_b1_s3_i27",
+        "@id": "http://purl.flvc.org/fcla/dt/3180288"
+      },
+      "extent": "7 p.",
+      "publisher": "None",
+      "rights": {
+        "text": "Use of this item is provided for non-commercial, personal, educational, and research use only. Florida State University Libraries is providing access to these materials for educational and research purposes and makes no warranty with regard to their use for other purposes. The written permission of the copyright owners and/or other rights holders (such as holders of publicity and/or privacy rights) is required for distribution, reproduction, or other use of protected items beyond that allowed by fair use or other statutory exemptions (see Title 17, U.S.C.). For information about the copyright and reproduction rights for this item, please contact Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida: https://www.lib.fsu.edu/department/special-collections-archives.",
+        "@id": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      },
+      "date": {
+        "begin": "1776-08-20",
+        "end": "1776-08-20",
+        "displayDate": "1776-08-20"
+      },
+      "type": "text",
+      "subject": [],
+      "alternative": [
+        "Regulations concerning the cadet-gentlemen, made into the troops of the king, by the order of 25 March 1776."
+      ],
+      "language": [
+        {
+          "name": "French"
+        }
+      ]
+    },
+    "dataProvider": "Florida State University Libraries",
+    "aggregatedCHO": "#sourceResource",
+    "provider": {
+      "name": "TO BE DETERMINED",
+      "@id": "DPLA provides?"
+    },
+    "@context": "http://api.dp.la/items/context",
+    "isShownAt": "http://purl.flvc.org/fcla/dt/3180288",
+    "preview": "http://fsu.digital.flvc.org/islandora/object/fsu:6628/datastream/TN/view"
+  },
+  {
+    "sourceResource": {
+      "spatial": [
+        {
+          "_:attribution": "This record contains information from Thesaurus of Geographic Names (TGN)\u00ae which is made available under the ODC Attribution License.",
+          "lat": "-.5",
+          "long": "-91"
+        }
+      ],
+      "collection": {
+        "name": "French Revolution Collection on Camille Desmoulins, Lucile Duplessis, and Arthur Dillon, 1702-1876",
+        "host": "Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida.",
+        "_:id": "http://purl.fcla.edu/fsu/MSS_2011-0329"
+      },
+      "description": [
+        {
+          "Summary": "Letter from the Lieutenant-General, Count O-Mahony of the Military Department to the Vicount of Foncaude. Most of the letter is illegible."
+        }
+      ],
+      "title": "Letter from the military department to the Vicount of Foncaude, July 29, 1816",
+      "identifier": {
+        "text": "MSS 20110329_b1_s3_i24",
+        "@id": "http://purl.flvc.org/fcla/dt/3180287"
+      },
+      "extent": "1 p.",
+      "publisher": "None",
+      "rights": {
+        "text": "Use of this item is provided for non-commercial, personal, educational, and research use only. Florida State University Libraries is providing access to these materials for educational and research purposes and makes no warranty with regard to their use for other purposes. The written permission of the copyright owners and/or other rights holders (such as holders of publicity and/or privacy rights) is required for distribution, reproduction, or other use of protected items beyond that allowed by fair use or other statutory exemptions (see Title 17, U.S.C.). For information about the copyright and reproduction rights for this item, please contact Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida: https://www.lib.fsu.edu/department/special-collections-archives.",
+        "@id": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      },
+      "date": {
+        "begin": "1816-07-29",
+        "end": "1816-07-29",
+        "displayDate": "1816-07-29"
+      },
+      "type": "text",
+      "subject": [
+        {
+          "name": "France--History--19th century",
+          "@id": "http://id.loc.gov/authorities/subjects/sh85051396"
+        }
+      ],
+      "alternative": [],
+      "genre": {
+        "name": "Letter"
+      },
+      "language": [
+        {
+          "name": "French"
+        }
+      ]
+    },
+    "dataProvider": "Florida State University Libraries",
+    "aggregatedCHO": "#sourceResource",
+    "provider": {
+      "name": "TO BE DETERMINED",
+      "@id": "DPLA provides?"
+    },
+    "@context": "http://api.dp.la/items/context",
+    "isShownAt": "http://purl.flvc.org/fcla/dt/3180287",
+    "preview": "http://fsu.digital.flvc.org/islandora/object/fsu:6627/datastream/TN/view"
+  },
+  {
+    "sourceResource": {
+      "description": [
+        {
+          "Summary": "Letter from the Army of the French Republic concerning General Macdonald. Includes the seal of the French Republic at the time and most of the letter is illegible."
+        }
+      ],
+      "collection": {
+        "name": "French Revolution Collection on Camille Desmoulins, Lucile Duplessis, and Arthur Dillon, 1702-1876",
+        "host": "Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida.",
+        "_:id": "http://purl.fcla.edu/fsu/MSS_2011-0329"
+      },
+      "rights": {
+        "text": "Use of this item is provided for non-commercial, personal, educational, and research use only. Florida State University Libraries is providing access to these materials for educational and research purposes and makes no warranty with regard to their use for other purposes. The written permission of the copyright owners and/or other rights holders (such as holders of publicity and/or privacy rights) is required for distribution, reproduction, or other use of protected items beyond that allowed by fair use or other statutory exemptions (see Title 17, U.S.C.). For information about the copyright and reproduction rights for this item, please contact Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida: https://www.lib.fsu.edu/department/special-collections-archives.",
+        "@id": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      },
+      "title": "Letter from the Army of the French Republic regarding General Macdonald, November 14, 1800",
+      "identifier": {
+        "text": "MSS 20110329_b1_s3_i26",
+        "@id": "http://purl.flvc.org/fcla/dt/3180289"
+      },
+      "extent": "1 p.",
+      "publisher": "None",
+      "type": "text",
+      "subject": [
+        {
+          "name": "France--History--Revolution, 1789-1799",
+          "@id": "http://id.loc.gov/authorities/subjects/sh85051319"
+        }
+      ],
+      "alternative": [],
+      "genre": {
+        "name": "Letter"
+      },
+      "language": [
+        {
+          "name": "French"
+        }
+      ]
+    },
+    "dataProvider": "Florida State University Libraries",
+    "aggregatedCHO": "#sourceResource",
+    "provider": {
+      "name": "TO BE DETERMINED",
+      "@id": "DPLA provides?"
+    },
+    "@context": "http://api.dp.la/items/context",
+    "isShownAt": "http://purl.flvc.org/fcla/dt/3180289",
+    "preview": "http://fsu.digital.flvc.org/islandora/object/fsu:6629/datastream/TN/view"
+  },
+  {
+    "sourceResource": {
+      "description": [
+        {
+          "Summary": "Letter written by the superior officers of the Dillon Regiment concerning Charles Moy's injuries and his inability to continue fighting in the army."
+        }
+      ],
+      "collection": {
+        "name": "French Revolution Collection on Camille Desmoulins, Lucile Duplessis, and Arthur Dillon, 1702-1876",
+        "host": "Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida.",
+        "_:id": "http://purl.fcla.edu/fsu/MSS_2011-0329"
+      },
+      "rights": {
+        "text": "Use of this item is provided for non-commercial, personal, educational, and research use only. Florida State University Libraries is providing access to these materials for educational and research purposes and makes no warranty with regard to their use for other purposes. The written permission of the copyright owners and/or other rights holders (such as holders of publicity and/or privacy rights) is required for distribution, reproduction, or other use of protected items beyond that allowed by fair use or other statutory exemptions (see Title 17, U.S.C.). For information about the copyright and reproduction rights for this item, please contact Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida: https://www.lib.fsu.edu/department/special-collections-archives.",
+        "@id": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      },
+      "title": "Letter from the superior officers of the Dillon Regiment regarding Charles Moy",
+      "identifier": {
+        "text": "MSS 20110329_b1_s3_i7",
+        "@id": "http://purl.flvc.org/fcla/dt/3180296"
+      },
+      "extent": "3 p.",
+      "publisher": "None",
+      "date": {
+        "begin": "1784-08-15",
+        "end": "1784-08-15",
+        "displayDate": "1784-08-15"
+      },
+      "type": "text",
+      "subject": [
+        {
+          "name": "Moy, Charles-Alexandre de, 1750-1834",
+          "@id": "http://id.loc.gov/authorities/names/no90009778"
+        },
+        {
+          "name": "France--History--18th century",
+          "@id": "http://id.loc.gov/authorities/subjects/sh85051305"
+        }
+      ],
+      "alternative": [],
+      "genre": {
+        "name": "Letter"
+      },
+      "language": [
+        {
+          "name": "French"
+        }
+      ]
+    },
+    "dataProvider": "Florida State University Libraries",
+    "aggregatedCHO": "#sourceResource",
+    "provider": {
+      "name": "TO BE DETERMINED",
+      "@id": "DPLA provides?"
+    },
+    "@context": "http://api.dp.la/items/context",
+    "isShownAt": "http://purl.flvc.org/fcla/dt/3180296",
+    "preview": "http://fsu.digital.flvc.org/islandora/object/fsu:6636/datastream/TN/view"
+  },
+  {
+    "sourceResource": {
+      "description": [
+        {
+          "Summary": "Receipt detailing the weight, amount, and expenses of various army purchases during the war between France and Austria."
+        }
+      ],
+      "collection": {
+        "name": "French Revolution Collection on Camille Desmoulins, Lucile Duplessis, and Arthur Dillon, 1702-1876",
+        "host": "Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida.",
+        "_:id": "http://purl.fcla.edu/fsu/MSS_2011-0329"
+      },
+      "rights": {
+        "text": "Use of this item is provided for non-commercial, personal, educational, and research use only. Florida State University Libraries is providing access to these materials for educational and research purposes and makes no warranty with regard to their use for other purposes. The written permission of the copyright owners and/or other rights holders (such as holders of publicity and/or privacy rights) is required for distribution, reproduction, or other use of protected items beyond that allowed by fair use or other statutory exemptions (see Title 17, U.S.C.). For information about the copyright and reproduction rights for this item, please contact Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida: https://www.lib.fsu.edu/department/special-collections-archives.",
+        "@id": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      },
+      "title": "Approximate detail of revenue and expenses from 1791 to 1798",
+      "identifier": {
+        "text": "MSS 20110329_b1_s3_i13",
+        "@id": "http://purl.flvc.org/fcla/dt/3180297"
+      },
+      "extent": "1 p.",
+      "publisher": "None",
+      "type": "text",
+      "subject": [
+        {
+          "name": "Dillon, Arthur, comte 1750-1794",
+          "@id": "http://id.loc.gov/authorities/names/nr2001040126"
+        },
+        {
+          "name": "France--History--Revolution, 1789-1799",
+          "@id": "http://id.loc.gov/authorities/subjects/sh85051319"
+        }
+      ],
+      "alternative": [],
+      "genre": {
+        "name": "Receipts"
+      },
+      "language": [
+        {
+          "name": "French"
+        }
+      ]
+    },
+    "dataProvider": "Florida State University Libraries",
+    "aggregatedCHO": "#sourceResource",
+    "provider": {
+      "name": "TO BE DETERMINED",
+      "@id": "DPLA provides?"
+    },
+    "@context": "http://api.dp.la/items/context",
+    "isShownAt": "http://purl.flvc.org/fcla/dt/3180297",
+    "preview": "http://fsu.digital.flvc.org/islandora/object/fsu:6637/datastream/TN/view"
+  },
+  {
+    "sourceResource": {
+      "description": [
+        "Letter from the king written for the Duke of Berwick and commander of the spanish army that explains the contentious relationship between France and Spain during the War of the Quadruple Alliance."
+      ],
+      "collection": {
+        "name": "French Revolution Collection on Camille Desmoulins, Lucile Duplessis, and Arthur Dillon, 1702-1876",
+        "host": "Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida.",
+        "_:id": "http://purl.fcla.edu/fsu/MSS_2011-0329"
+      },
+      "rights": {
+        "text": "Use of this item is provided for non-commercial, personal, educational, and research use only. Florida State University Libraries is providing access to these materials for educational and research purposes and makes no warranty with regard to their use for other purposes. The written permission of the copyright owners and/or other rights holders (such as holders of publicity and/or privacy rights) is required for distribution, reproduction, or other use of protected items beyond that allowed by fair use or other statutory exemptions (see Title 17, U.S.C.). For information about the copyright and reproduction rights for this item, please contact Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida: https://www.lib.fsu.edu/department/special-collections-archives.",
+        "@id": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      },
+      "title": "Letter from the king",
+      "identifier": {
+        "text": "MSS 20110329_b1_s3_i31",
+        "@id": "http://purl.flvc.org/fcla/dt/3180298"
+      },
+      "extent": "4 p.",
+      "publisher": "None",
+      "date": {
+        "begin": "1719-05-20",
+        "end": "1719-05-20",
+        "displayDate": "1719-05-20"
+      },
+      "type": "text",
+      "subject": [
+        {
+          "name": "Berwick, James Fitzjames, Duke of, 1670-1734",
+          "@id": "http://id.loc.gov/authorities/names/n85088696"
+        },
+        {
+          "name": "Louis XV, King of France, 1710-1774",
+          "@id": "http://id.loc.gov/authorities/names/n50080622"
+        }
+      ],
+      "alternative": [],
+      "language": [
+        {
+          "name": "French"
+        }
+      ]
+    },
+    "dataProvider": "Florida State University Libraries",
+    "aggregatedCHO": "#sourceResource",
+    "provider": {
+      "name": "TO BE DETERMINED",
+      "@id": "DPLA provides?"
+    },
+    "@context": "http://api.dp.la/items/context",
+    "isShownAt": "http://purl.flvc.org/fcla/dt/3180298",
+    "preview": "http://fsu.digital.flvc.org/islandora/object/fsu:6638/datastream/TN/view"
+  },
+  {
+    "sourceResource": {
+      "description": [
+        "Receipts listing the items purchased, whom they were purchased by, and total expenses."
+      ],
+      "collection": {
+        "name": "French Revolution Collection on Camille Desmoulins, Lucile Duplessis, and Arthur Dillon, 1702-1876",
+        "host": "Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida.",
+        "_:id": "http://purl.fcla.edu/fsu/MSS_2011-0329"
+      },
+      "rights": {
+        "text": "Use of this item is provided for non-commercial, personal, educational, and research use only. Florida State University Libraries is providing access to these materials for educational and research purposes and makes no warranty with regard to their use for other purposes. The written permission of the copyright owners and/or other rights holders (such as holders of publicity and/or privacy rights) is required for distribution, reproduction, or other use of protected items beyond that allowed by fair use or other statutory exemptions (see Title 17, U.S.C.). For information about the copyright and reproduction rights for this item, please contact Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida: https://www.lib.fsu.edu/department/special-collections-archives.",
+        "@id": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      },
+      "title": "Berwick Regiment list of revenue and expenses. January, 1772 to May, 1772",
+      "identifier": {
+        "text": "MSS 20110329_b1_s3_i33",
+        "@id": "http://purl.flvc.org/fcla/dt/3180300"
+      },
+      "publisher": "None",
+      "date": {
+        "begin": "1772",
+        "end": "1772",
+        "displayDate": "1772"
+      },
+      "type": "text",
+      "subject": [
+        {
+          "name": "Napoleon I, Emperor of the French, 1769-1821",
+          "@id": "http://id.loc.gov/authorities/names/n79054933"
+        }
+      ],
+      "alternative": [],
+      "genre": {
+        "name": "Receipts"
+      },
+      "language": [
+        {
+          "name": "French"
+        }
+      ]
+    },
+    "dataProvider": "Florida State University Libraries",
+    "aggregatedCHO": "#sourceResource",
+    "provider": {
+      "name": "TO BE DETERMINED",
+      "@id": "DPLA provides?"
+    },
+    "@context": "http://api.dp.la/items/context",
+    "isShownAt": "http://purl.flvc.org/fcla/dt/3180300",
+    "preview": "http://fsu.digital.flvc.org/islandora/object/fsu:6640/datastream/TN/view"
+  },
+  {
+    "sourceResource": {
+      "description": [
+        "Personal letter written to J. L. Mallet-du-San, secretary to the auditor's office in London concerning the Napoleonic Wars and the author's own concerns."
+      ],
+      "collection": {
+        "name": "French Revolution Collection on Camille Desmoulins, Lucile Duplessis, and Arthur Dillon, 1702-1876",
+        "host": "Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida.",
+        "_:id": "http://purl.fcla.edu/fsu/MSS_2011-0329"
+      },
+      "rights": {
+        "text": "Use of this item is provided for non-commercial, personal, educational, and research use only. Florida State University Libraries is providing access to these materials for educational and research purposes and makes no warranty with regard to their use for other purposes. The written permission of the copyright owners and/or other rights holders (such as holders of publicity and/or privacy rights) is required for distribution, reproduction, or other use of protected items beyond that allowed by fair use or other statutory exemptions (see Title 17, U.S.C.). For information about the copyright and reproduction rights for this item, please contact Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida: https://www.lib.fsu.edu/department/special-collections-archives.",
+        "@id": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      },
+      "title": "Letter to J. L. Mallet-du-San",
+      "identifier": {
+        "text": "MSS 20110329_b1_s3_i18",
+        "@id": "http://purl.flvc.org/fcla/dt/3180301"
+      },
+      "extent": "3 p.",
+      "publisher": "None",
+      "date": {
+        "begin": "1800-03",
+        "end": "1800-03",
+        "displayDate": "1800-03"
+      },
+      "type": "text",
+      "subject": [
+        {
+          "name": "Napoleonic Wars, 1800-1815",
+          "@id": "http://id.loc.gov/authorities/subjects/sh85089767"
+        }
+      ],
+      "alternative": [],
+      "genre": {
+        "name": "Letter"
+      },
+      "language": [
+        {
+          "name": "French"
+        }
+      ]
+    },
+    "dataProvider": "Florida State University Libraries",
+    "aggregatedCHO": "#sourceResource",
+    "provider": {
+      "name": "TO BE DETERMINED",
+      "@id": "DPLA provides?"
+    },
+    "@context": "http://api.dp.la/items/context",
+    "isShownAt": "http://purl.flvc.org/fcla/dt/3180301",
+    "preview": "http://fsu.digital.flvc.org/islandora/object/fsu:6641/datastream/TN/view"
+  },
+  {
+    "sourceResource": {
+      "extent": "2 p.",
+      "publisher": "None",
+      "rights": {
+        "text": "Use of this item is provided for non-commercial, personal, educational, and research use only. Florida State University Libraries is providing access to these materials for educational and research purposes and makes no warranty with regard to their use for other purposes. The written permission of the copyright owners and/or other rights holders (such as holders of publicity and/or privacy rights) is required for distribution, reproduction, or other use of protected items beyond that allowed by fair use or other statutory exemptions (see Title 17, U.S.C.). For information about the copyright and reproduction rights for this item, please contact Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida: https://www.lib.fsu.edu/department/special-collections-archives.",
+        "@id": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      },
+      "collection": {
+        "name": "French Revolution Collection on Camille Desmoulins, Lucile Duplessis, and Arthur Dillon, 1702-1876",
+        "host": "Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida.",
+        "_:id": "http://purl.fcla.edu/fsu/MSS_2011-0329"
+      },
+      "type": "text",
+      "alternative": [
+        "Note regarding Dillon's Regiment"
+      ],
+      "identifier": {
+        "text": "MSS 20110329_b1_s3_i5",
+        "@id": "http://purl.flvc.org/fcla/dt/3180299"
+      },
+      "title": "Letter on Jean MacDonnogh",
+      "language": [
+        {
+          "name": "French"
+        }
+      ]
+    },
+    "dataProvider": "Florida State University Libraries",
+    "aggregatedCHO": "#sourceResource",
+    "provider": {
+      "name": "TO BE DETERMINED",
+      "@id": "DPLA provides?"
+    },
+    "@context": "http://api.dp.la/items/context",
+    "isShownAt": "http://purl.flvc.org/fcla/dt/3180299",
+    "preview": "http://fsu.digital.flvc.org/islandora/object/fsu:6639/datastream/TN/view"
+  },
+  {
+    "sourceResource": {
+      "description": [
+        {
+          "Summary": "Handwritten letter detailing the battles Lieutenant Colonel James Gormocan has fought in and what his pay should be based upon his duties as an officer in the 92nd Regiment."
+        }
+      ],
+      "collection": {
+        "name": "French Revolution Collection on Camille Desmoulins, Lucile Duplessis, and Arthur Dillon, 1702-1876",
+        "host": "Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida.",
+        "_:id": "http://purl.fcla.edu/fsu/MSS_2011-0329"
+      },
+      "rights": {
+        "text": "Use of this item is provided for non-commercial, personal, educational, and research use only. Florida State University Libraries is providing access to these materials for educational and research purposes and makes no warranty with regard to their use for other purposes. The written permission of the copyright owners and/or other rights holders (such as holders of publicity and/or privacy rights) is required for distribution, reproduction, or other use of protected items beyond that allowed by fair use or other statutory exemptions (see Title 17, U.S.C.). For information about the copyright and reproduction rights for this item, please contact Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida: https://www.lib.fsu.edu/department/special-collections-archives.",
+        "@id": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      },
+      "title": "Salary for Lieutenant Colonel James Gormocan",
+      "identifier": {
+        "text": "MSS 20110329_b1_s3_i1",
+        "@id": "http://purl.flvc.org/fcla/dt/3180307"
+      },
+      "extent": "1 p.",
+      "publisher": "None",
+      "date": {
+        "begin": "1792-01-24",
+        "end": "1792-01-24",
+        "displayDate": "1792-01-24"
+      },
+      "type": "text",
+      "subject": [
+        {
+          "name": "France--History--Revolution, 1789-1799",
+          "@id": "http://id.loc.gov/authorities/subjects/sh85051319"
+        }
+      ],
+      "alternative": [],
+      "genre": {
+        "name": "Letter"
+      },
+      "language": [
+        {
+          "name": "French"
+        }
+      ]
+    },
+    "dataProvider": "Florida State University Libraries",
+    "aggregatedCHO": "#sourceResource",
+    "provider": {
+      "name": "TO BE DETERMINED",
+      "@id": "DPLA provides?"
+    },
+    "@context": "http://api.dp.la/items/context",
+    "isShownAt": "http://purl.flvc.org/fcla/dt/3180307",
+    "preview": "http://fsu.digital.flvc.org/islandora/object/fsu:6647/datastream/TN/view"
+  },
+  {
+    "sourceResource": {
+      "description": [
+        {
+          "Summary": "Letter written by Count August Henry of Dillon to Brother Philip of Colloredo regarding payments and other issues. Most of the letter is illegible."
+        }
+      ],
+      "collection": {
+        "name": "French Revolution Collection on Camille Desmoulins, Lucile Duplessis, and Arthur Dillon, 1702-1876",
+        "host": "Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida.",
+        "_:id": "http://purl.fcla.edu/fsu/MSS_2011-0329"
+      },
+      "rights": {
+        "text": "Use of this item is provided for non-commercial, personal, educational, and research use only. Florida State University Libraries is providing access to these materials for educational and research purposes and makes no warranty with regard to their use for other purposes. The written permission of the copyright owners and/or other rights holders (such as holders of publicity and/or privacy rights) is required for distribution, reproduction, or other use of protected items beyond that allowed by fair use or other statutory exemptions (see Title 17, U.S.C.). For information about the copyright and reproduction rights for this item, please contact Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida: https://www.lib.fsu.edu/department/special-collections-archives.",
+        "@id": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      },
+      "title": "Letter to Brother Philippe of Colloredo from the Count of Dillon",
+      "identifier": {
+        "text": "MSS 20110329_b1_s3_i16",
+        "@id": "http://purl.flvc.org/fcla/dt/3180306"
+      },
+      "extent": "3 p.",
+      "publisher": "None",
+      "type": "text",
+      "subject": [
+        {
+          "name": "France--History",
+          "@id": "http://id.loc.gov/authorities/subjects/sh85051256"
+        }
+      ],
+      "alternative": [],
+      "genre": {
+        "name": "Letter"
+      },
+      "language": [
+        {
+          "name": "French"
+        }
+      ]
+    },
+    "dataProvider": "Florida State University Libraries",
+    "aggregatedCHO": "#sourceResource",
+    "provider": {
+      "name": "TO BE DETERMINED",
+      "@id": "DPLA provides?"
+    },
+    "@context": "http://api.dp.la/items/context",
+    "isShownAt": "http://purl.flvc.org/fcla/dt/3180306",
+    "preview": "http://fsu.digital.flvc.org/islandora/object/fsu:6646/datastream/TN/view"
+  },
+  {
+    "sourceResource": {
+      "description": [
+        "Letter written to the male voters living in Herault, France from the president of the electoral college in Paris named Le Comte de Lally-Tolendal. The letter is meant to convince wealthy men that the newly re-instated monarchy will ensure that they are allowed to vote in an election."
+      ],
+      "collection": {
+        "name": "French Revolution Collection on Camille Desmoulins, Lucile Duplessis, and Arthur Dillon, 1702-1876",
+        "host": "Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida.",
+        "_:id": "http://purl.fcla.edu/fsu/MSS_2011-0329"
+      },
+      "rights": {
+        "text": "Use of this item is provided for non-commercial, personal, educational, and research use only. Florida State University Libraries is providing access to these materials for educational and research purposes and makes no warranty with regard to their use for other purposes. The written permission of the copyright owners and/or other rights holders (such as holders of publicity and/or privacy rights) is required for distribution, reproduction, or other use of protected items beyond that allowed by fair use or other statutory exemptions (see Title 17, U.S.C.). For information about the copyright and reproduction rights for this item, please contact Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida: https://www.lib.fsu.edu/department/special-collections-archives.",
+        "@id": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      },
+      "title": "The president of the electoral college to the gentlemen voters of Herault.",
+      "identifier": {
+        "text": "MSS 20110329_b1_s3_i30",
+        "@id": "http://purl.flvc.org/fcla/dt/3180309"
+      },
+      "extent": "4 p.",
+      "publisher": "None",
+      "date": {
+        "begin": "1815-08-02",
+        "end": "1815-08-02",
+        "displayDate": "1815-08-02"
+      },
+      "type": "text",
+      "subject": [
+        {
+          "name": "Lally-Tolendal, Trophime-Gerard, marquis de 1751-1830",
+          "@id": "http://id.loc.gov/authorities/names/n84005257"
+        },
+        {
+          "name": "France. Assembl\u00e9e nationale (1871-1942). Chambre des d\u00e9put\u00e9s",
+          "@id": "http://id.loc.gov/authorities/names/n79117287"
+        }
+      ],
+      "alternative": [],
+      "genre": {
+        "name": "Letter"
+      },
+      "language": [
+        {
+          "name": "French"
+        }
+      ]
+    },
+    "dataProvider": "Florida State University Libraries",
+    "aggregatedCHO": "#sourceResource",
+    "provider": {
+      "name": "TO BE DETERMINED",
+      "@id": "DPLA provides?"
+    },
+    "@context": "http://api.dp.la/items/context",
+    "isShownAt": "http://purl.flvc.org/fcla/dt/3180309",
+    "preview": "http://fsu.digital.flvc.org/islandora/object/fsu:6649/datastream/TN/view"
+  },
+  {
+    "sourceResource": {
+      "description": [
+        "First edition of \"The Old Franciscan\" written by Camille Desmoulins that appeals to those who fight during the French Revolution in favor of a french republic and argues against the restraints put upon journalists in France."
+      ],
+      "collection": {
+        "name": "French Revolution Collection on Camille Desmoulins, Lucile Duplessis, and Arthur Dillon, 1702-1876",
+        "host": "Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida.",
+        "_:id": "http://purl.fcla.edu/fsu/MSS_2011-0329"
+      },
+      "creator": [
+        {
+          "name": "Desmoulins, Camille 1760-1794",
+          "@id": "http://id.loc.gov/authorities/names/n85242196"
+        }
+      ],
+      "rights": {
+        "text": "Use of this item is provided for non-commercial, personal, educational, and research use only. Florida State University Libraries is providing access to these materials for educational and research purposes and makes no warranty with regard to their use for other purposes. The written permission of the copyright owners and/or other rights holders (such as holders of publicity and/or privacy rights) is required for distribution, reproduction, or other use of protected items beyond that allowed by fair use or other statutory exemptions (see Title 17, U.S.C.). For information about the copyright and reproduction rights for this item, please contact Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida: https://www.lib.fsu.edu/department/special-collections-archives.",
+        "@id": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      },
+      "title": "Le Vieux Cordelier",
+      "identifier": {
+        "text": "MSS 20110329_b1_s4_ss1_i1",
+        "@id": "http://purl.flvc.org/fcla/dt/3180305"
+      },
+      "extent": "8 p.",
+      "publisher": "None",
+      "date": {
+        "begin": "1793",
+        "end": "1793",
+        "displayDate": "1793"
+      },
+      "type": "text",
+      "subject": [
+        {
+          "name": "Revolutionary literature, French",
+          "@id": "http://id.loc.gov/authorities/subjects/sh87000416"
+        },
+        {
+          "name": "Jacobins",
+          "@id": "http://id.loc.gov/authorities/subjects/sh85069215"
+        }
+      ],
+      "alternative": [
+        "The old franciscan"
+      ],
+      "genre": {
+        "name": "Journals"
+      },
+      "language": [
+        {
+          "name": "French"
+        }
+      ]
+    },
+    "dataProvider": "Florida State University Libraries",
+    "aggregatedCHO": "#sourceResource",
+    "provider": {
+      "name": "TO BE DETERMINED",
+      "@id": "DPLA provides?"
+    },
+    "@context": "http://api.dp.la/items/context",
+    "isShownAt": "http://purl.flvc.org/fcla/dt/3180305",
+    "preview": "http://fsu.digital.flvc.org/islandora/object/fsu:6645/datastream/TN/view"
+  },
+  {
+    "sourceResource": {
+      "description": [
+        {
+          "Summary": "Letter announcing that Earl August Henry Dillon at Rome is being awarded the \"gold cross of devotion\" by the French Embassy."
+        }
+      ],
+      "collection": {
+        "name": "French Revolution Collection on Camille Desmoulins, Lucile Duplessis, and Arthur Dillon, 1702-1876",
+        "host": "Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida.",
+        "_:id": "http://purl.fcla.edu/fsu/MSS_2011-0329"
+      },
+      "rights": {
+        "text": "Use of this item is provided for non-commercial, personal, educational, and research use only. Florida State University Libraries is providing access to these materials for educational and research purposes and makes no warranty with regard to their use for other purposes. The written permission of the copyright owners and/or other rights holders (such as holders of publicity and/or privacy rights) is required for distribution, reproduction, or other use of protected items beyond that allowed by fair use or other statutory exemptions (see Title 17, U.S.C.). For information about the copyright and reproduction rights for this item, please contact Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida: https://www.lib.fsu.edu/department/special-collections-archives.",
+        "@id": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      },
+      "title": "Letter from the embassy of France to Rome",
+      "identifier": {
+        "text": "MSS 20110329_b1_s3_i21",
+        "@id": "http://purl.flvc.org/fcla/dt/3180308"
+      },
+      "extent": "1 p.",
+      "publisher": "None",
+      "date": {
+        "begin": "1847",
+        "end": "1847",
+        "displayDate": "1847"
+      },
+      "type": "text",
+      "subject": [
+        {
+          "name": "France--History--19th century",
+          "@id": "http://id.loc.gov/authorities/subjects/sh85051396"
+        }
+      ],
+      "alternative": [],
+      "genre": {
+        "name": "Letter"
+      },
+      "language": [
+        {
+          "name": "Italian"
+        }
+      ]
+    },
+    "dataProvider": "Florida State University Libraries",
+    "aggregatedCHO": "#sourceResource",
+    "provider": {
+      "name": "TO BE DETERMINED",
+      "@id": "DPLA provides?"
+    },
+    "@context": "http://api.dp.la/items/context",
+    "isShownAt": "http://purl.flvc.org/fcla/dt/3180308",
+    "preview": "http://fsu.digital.flvc.org/islandora/object/fsu:6648/datastream/TN/view"
+  },
+  {
+    "sourceResource": {
+      "description": [
+        {
+          "Summary": "Letter from Justin-Bonaventure Morard of Galles, commander of the army, concerning the republic of France and the military during the French Revolution."
+        }
+      ],
+      "collection": {
+        "name": "French Revolution Collection on Camille Desmoulins, Lucile Duplessis, and Arthur Dillon, 1702-1876",
+        "host": "Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida.",
+        "_:id": "http://purl.fcla.edu/fsu/MSS_2011-0329"
+      },
+      "creator": [
+        {
+          "name": "Morard de Galles, Justin-Bonaventure 1741-1809",
+          "@id": "http://id.loc.gov/authorities/names/no2015059047"
+        }
+      ],
+      "rights": {
+        "text": "Use of this item is provided for non-commercial, personal, educational, and research use only. Florida State University Libraries is providing access to these materials for educational and research purposes and makes no warranty with regard to their use for other purposes. The written permission of the copyright owners and/or other rights holders (such as holders of publicity and/or privacy rights) is required for distribution, reproduction, or other use of protected items beyond that allowed by fair use or other statutory exemptions (see Title 17, U.S.C.). For information about the copyright and reproduction rights for this item, please contact Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida: https://www.lib.fsu.edu/department/special-collections-archives.",
+        "@id": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      },
+      "title": "Letter from Morard of Galles",
+      "identifier": {
+        "text": "MSS 20110329_bi_s3_i10",
+        "@id": "http://purl.flvc.org/fcla/dt/3180284"
+      },
+      "extent": "3 p.",
+      "publisher": "None",
+      "type": "text",
+      "subject": [
+        {
+          "name": "France--History--Revolution, 1789-1799",
+          "@id": "http://id.loc.gov/authorities/subjects/sh85051319"
+        }
+      ],
+      "alternative": [],
+      "genre": {
+        "name": "Letter"
+      },
+      "language": [
+        {
+          "name": "French"
+        }
+      ]
+    },
+    "dataProvider": "Florida State University Libraries",
+    "aggregatedCHO": "#sourceResource",
+    "provider": {
+      "name": "TO BE DETERMINED",
+      "@id": "DPLA provides?"
+    },
+    "@context": "http://api.dp.la/items/context",
+    "isShownAt": "http://purl.flvc.org/fcla/dt/3180284",
+    "preview": "http://fsu.digital.flvc.org/islandora/object/fsu:6623/datastream/TN/view"
+  },
+  {
+    "sourceResource": {
+      "description": [
+        {
+          "Summary": "Handwritten list of the names, rankings, and other attributes of the men serving in the regiment of Arthur Dillon, which includes notes at the bottom and on the second page."
+        }
+      ],
+      "collection": {
+        "name": "French Revolution Collection on Camille Desmoulins, Lucile Duplessis, and Arthur Dillon, 1702-1876",
+        "host": "Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida.",
+        "_:id": "http://purl.fcla.edu/fsu/MSS_2011-0329"
+      },
+      "rights": {
+        "text": "Use of this item is provided for non-commercial, personal, educational, and research use only. Florida State University Libraries is providing access to these materials for educational and research purposes and makes no warranty with regard to their use for other purposes. The written permission of the copyright owners and/or other rights holders (such as holders of publicity and/or privacy rights) is required for distribution, reproduction, or other use of protected items beyond that allowed by fair use or other statutory exemptions (see Title 17, U.S.C.). For information about the copyright and reproduction rights for this item, please contact Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida: https://www.lib.fsu.edu/department/special-collections-archives.",
+        "@id": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      },
+      "title": "List of the regiment of Dillon",
+      "identifier": {
+        "text": "MSS 20110329_b1_s3_i12",
+        "@id": "http://purl.flvc.org/fcla/dt/3180283"
+      },
+      "extent": "2 p.",
+      "publisher": "None",
+      "date": {
+        "begin": "1797",
+        "end": "1797",
+        "displayDate": "1797"
+      },
+      "type": "text",
+      "subject": [
+        {
+          "name": "Dillon, Arthur, comte 1750-1794",
+          "@id": "http://id.loc.gov/authorities/names/nr2001040126"
+        },
+        {
+          "name": "First Coalition, War of the, 1792-1797",
+          "@id": "http://id.loc.gov/authorities/subjects/sh85048583"
+        },
+        {
+          "name": "France--History--Revolution, 1789-1799",
+          "@id": "http://id.loc.gov/authorities/subjects/sh85051319"
+        }
+      ],
+      "alternative": [],
+      "genre": {
+        "name": "Notes"
+      },
+      "language": [
+        {
+          "name": "French"
+        }
+      ]
+    },
+    "dataProvider": "Florida State University Libraries",
+    "aggregatedCHO": "#sourceResource",
+    "provider": {
+      "name": "TO BE DETERMINED",
+      "@id": "DPLA provides?"
+    },
+    "@context": "http://api.dp.la/items/context",
+    "isShownAt": "http://purl.flvc.org/fcla/dt/3180283",
+    "preview": "http://fsu.digital.flvc.org/islandora/object/fsu:6622/datastream/TN/view"
+  },
+  {
+    "sourceResource": {
+      "description": [
+        "Fourth edition of \"The Old Franciscan\" written to defend the third edition and argue against the monarchy of France."
+      ],
+      "collection": {
+        "name": "French Revolution Collection on Camille Desmoulins, Lucile Duplessis, and Arthur Dillon, 1702-1876",
+        "host": "Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida.",
+        "_:id": "http://purl.fcla.edu/fsu/MSS_2011-0329"
+      },
+      "creator": [
+        {
+          "name": "Desmoulins, Camille 1760-1794",
+          "@id": "http://id.loc.gov/authorities/names/n85242196"
+        }
+      ],
+      "rights": {
+        "text": "Use of this item is provided for non-commercial, personal, educational, and research use only. Florida State University Libraries is providing access to these materials for educational and research purposes and makes no warranty with regard to their use for other purposes. The written permission of the copyright owners and/or other rights holders (such as holders of publicity and/or privacy rights) is required for distribution, reproduction, or other use of protected items beyond that allowed by fair use or other statutory exemptions (see Title 17, U.S.C.). For information about the copyright and reproduction rights for this item, please contact Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida: https://www.lib.fsu.edu/department/special-collections-archives.",
+        "@id": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      },
+      "title": "Le Vieux Cordelier",
+      "identifier": {
+        "text": "MSS 20110329_b1_s4_ss1_i4",
+        "@id": "http://purl.flvc.org/fcla/dt/3180285"
+      },
+      "extent": "16 p.",
+      "publisher": "None",
+      "date": {
+        "begin": "1793",
+        "end": "1793",
+        "displayDate": "1793"
+      },
+      "type": "text",
+      "subject": [
+        {
+          "name": "Jacobins",
+          "@id": "http://id.loc.gov/authorities/subjects/sh85069215"
+        },
+        {
+          "name": "Revolutionary literature, French",
+          "@id": "http://id.loc.gov/authorities/subjects/sh87000416"
+        }
+      ],
+      "alternative": [
+        "The old franciscan"
+      ],
+      "genre": {
+        "name": "Journals"
+      },
+      "language": [
+        {
+          "name": "French"
+        }
+      ]
+    },
+    "dataProvider": "Florida State University Libraries",
+    "aggregatedCHO": "#sourceResource",
+    "provider": {
+      "name": "TO BE DETERMINED",
+      "@id": "DPLA provides?"
+    },
+    "@context": "http://api.dp.la/items/context",
+    "isShownAt": "http://purl.flvc.org/fcla/dt/3180285",
+    "preview": "http://fsu.digital.flvc.org/islandora/object/fsu:6624/datastream/TN/view"
+  },
+  {
+    "sourceResource": {
+      "description": [
+        {
+          "Summary": "Brief response to a previous letter sent to the Duke of Fitz-James. At the end of the letter, the Duke proclaims himself a humble and obedient servant to the man this letter was written to."
+        }
+      ],
+      "collection": {
+        "name": "French Revolution Collection on Camille Desmoulins, Lucile Duplessis, and Arthur Dillon, 1702-1876",
+        "host": "Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida.",
+        "_:id": "http://purl.fcla.edu/fsu/MSS_2011-0329"
+      },
+      "creator": [
+        {
+          "name": "Fitzjames, Charles de Fitzjames, duc de 1712-1787",
+          "@id": "http://id.loc.gov/authorities/names/nr2005026935"
+        }
+      ],
+      "rights": {
+        "text": "Use of this item is provided for non-commercial, personal, educational, and research use only. Florida State University Libraries is providing access to these materials for educational and research purposes and makes no warranty with regard to their use for other purposes. The written permission of the copyright owners and/or other rights holders (such as holders of publicity and/or privacy rights) is required for distribution, reproduction, or other use of protected items beyond that allowed by fair use or other statutory exemptions (see Title 17, U.S.C.). For information about the copyright and reproduction rights for this item, please contact Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida: https://www.lib.fsu.edu/department/special-collections-archives.",
+        "@id": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      },
+      "title": "Note from the Duke of Fitz-James, Paris",
+      "identifier": {
+        "text": "MSS 20110329_b1_s3_i34",
+        "@id": "http://purl.flvc.org/fcla/dt/3180286"
+      },
+      "extent": "1 p.",
+      "publisher": "None",
+      "date": {
+        "begin": "1774-03-05",
+        "end": "1774-03-05",
+        "displayDate": "1774-03-05"
+      },
+      "type": "text",
+      "subject": [
+        {
+          "name": "France--History--18th century",
+          "@id": "http://id.loc.gov/authorities/subjects/sh85051305"
+        }
+      ],
+      "alternative": [],
+      "genre": {
+        "name": "Letter"
+      },
+      "language": [
+        {
+          "name": "French"
+        }
+      ]
+    },
+    "dataProvider": "Florida State University Libraries",
+    "aggregatedCHO": "#sourceResource",
+    "provider": {
+      "name": "TO BE DETERMINED",
+      "@id": "DPLA provides?"
+    },
+    "@context": "http://api.dp.la/items/context",
+    "isShownAt": "http://purl.flvc.org/fcla/dt/3180286",
+    "preview": "http://fsu.digital.flvc.org/islandora/object/fsu:6626/datastream/TN/view"
+  },
+  {
+    "sourceResource": {
+      "description": [
+        "Document explaining the relations one must possess to obtain the Cross of Devotion, including a genealogy chart and explanation of how one can prove their relations."
+      ],
+      "collection": {
+        "name": "French Revolution Collection on Camille Desmoulins, Lucile Duplessis, and Arthur Dillon, 1702-1876",
+        "host": "Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida.",
+        "_:id": "http://purl.fcla.edu/fsu/MSS_2011-0329"
+      },
+      "rights": {
+        "text": "Use of this item is provided for non-commercial, personal, educational, and research use only. Florida State University Libraries is providing access to these materials for educational and research purposes and makes no warranty with regard to their use for other purposes. The written permission of the copyright owners and/or other rights holders (such as holders of publicity and/or privacy rights) is required for distribution, reproduction, or other use of protected items beyond that allowed by fair use or other statutory exemptions (see Title 17, U.S.C.). For information about the copyright and reproduction rights for this item, please contact Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida: https://www.lib.fsu.edu/department/special-collections-archives.",
+        "@id": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      },
+      "title": "Note of the documents necessary to obtain the cross of devotion",
+      "identifier": {
+        "text": "MSS 20110329_b1_s3_i9",
+        "@id": "http://purl.flvc.org/fcla/dt/3180294"
+      },
+      "extent": "1 p.",
+      "publisher": "None",
+      "type": "text",
+      "subject": [],
+      "alternative": [],
+      "genre": {
+        "name": "Notes"
+      },
+      "language": [
+        {
+          "name": "Italian"
+        }
+      ]
+    },
+    "dataProvider": "Florida State University Libraries",
+    "aggregatedCHO": "#sourceResource",
+    "provider": {
+      "name": "TO BE DETERMINED",
+      "@id": "DPLA provides?"
+    },
+    "@context": "http://api.dp.la/items/context",
+    "isShownAt": "http://purl.flvc.org/fcla/dt/3180294",
+    "preview": "http://fsu.digital.flvc.org/islandora/object/fsu:6634/datastream/TN/view"
+  },
+  {
+    "sourceResource": {
+      "extent": "2 p.",
+      "description": [
+        "Untitled document with handwritten notes, diagrams, and drawings."
+      ],
+      "rights": {
+        "text": "Use of this item is provided for non-commercial, personal, educational, and research use only. Florida State University Libraries is providing access to these materials for educational and research purposes and makes no warranty with regard to their use for other purposes. The written permission of the copyright owners and/or other rights holders (such as holders of publicity and/or privacy rights) is required for distribution, reproduction, or other use of protected items beyond that allowed by fair use or other statutory exemptions (see Title 17, U.S.C.). For information about the copyright and reproduction rights for this item, please contact Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida: https://www.lib.fsu.edu/department/special-collections-archives.",
+        "@id": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      },
+      "collection": {
+        "name": "French Revolution Collection on Camille Desmoulins, Lucile Duplessis, and Arthur Dillon, 1702-1876",
+        "host": "Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida.",
+        "_:id": "http://purl.fcla.edu/fsu/MSS_2011-0329"
+      },
+      "publisher": "None",
+      "type": "text",
+      "language": [
+        {
+          "name": "French"
+        }
+      ],
+      "title": "Text and drawings",
+      "alternative": [],
+      "genre": {
+        "name": "Notes"
+      },
+      "identifier": {
+        "text": "MSS 20110329_b1_s3_i19",
+        "@id": "http://purl.flvc.org/fcla/dt/3180293"
+      }
+    },
+    "dataProvider": "Florida State University Libraries",
+    "aggregatedCHO": "#sourceResource",
+    "provider": {
+      "name": "TO BE DETERMINED",
+      "@id": "DPLA provides?"
+    },
+    "@context": "http://api.dp.la/items/context",
+    "isShownAt": "http://purl.flvc.org/fcla/dt/3180293",
+    "preview": "http://fsu.digital.flvc.org/islandora/object/fsu:6633/datastream/TN/view"
+  },
+  {
+    "sourceResource": {
+      "description": [
+        {
+          "Summary": "Letter from the Count of Dillon listing certain expenses and other concerns. Much of the letter is illegible."
+        }
+      ],
+      "collection": {
+        "name": "French Revolution Collection on Camille Desmoulins, Lucile Duplessis, and Arthur Dillon, 1702-1876",
+        "host": "Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida.",
+        "_:id": "http://purl.fcla.edu/fsu/MSS_2011-0329"
+      },
+      "rights": {
+        "text": "Use of this item is provided for non-commercial, personal, educational, and research use only. Florida State University Libraries is providing access to these materials for educational and research purposes and makes no warranty with regard to their use for other purposes. The written permission of the copyright owners and/or other rights holders (such as holders of publicity and/or privacy rights) is required for distribution, reproduction, or other use of protected items beyond that allowed by fair use or other statutory exemptions (see Title 17, U.S.C.). For information about the copyright and reproduction rights for this item, please contact Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida: https://www.lib.fsu.edu/department/special-collections-archives.",
+        "@id": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      },
+      "title": "Letter to the Count of Dillon",
+      "identifier": {
+        "text": "MSS 20110329_b1_s3_i23",
+        "@id": "http://purl.flvc.org/fcla/dt/3180295"
+      },
+      "extent": "2 p.",
+      "publisher": "None",
+      "date": {
+        "begin": "1847-09-11",
+        "end": "1847-09-11",
+        "displayDate": "1847-09-11"
+      },
+      "type": "text",
+      "subject": [
+        {
+          "name": "France--History--19th century",
+          "@id": "http://id.loc.gov/authorities/subjects/sh85051396"
+        }
+      ],
+      "alternative": [],
+      "genre": {
+        "name": "Letter"
+      },
+      "language": [
+        {
+          "name": "French"
+        }
+      ]
+    },
+    "dataProvider": "Florida State University Libraries",
+    "aggregatedCHO": "#sourceResource",
+    "provider": {
+      "name": "TO BE DETERMINED",
+      "@id": "DPLA provides?"
+    },
+    "@context": "http://api.dp.la/items/context",
+    "isShownAt": "http://purl.flvc.org/fcla/dt/3180295",
+    "preview": "http://fsu.digital.flvc.org/islandora/object/fsu:6635/datastream/TN/view"
+  },
+  {
+    "sourceResource": {
+      "description": [
+        "Receipts that list the total expenses of various military purchases and who they were purchased by."
+      ],
+      "collection": {
+        "name": "French Revolution Collection on Camille Desmoulins, Lucile Duplessis, and Arthur Dillon, 1702-1876",
+        "host": "Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida.",
+        "_:id": "http://purl.fcla.edu/fsu/MSS_2011-0329"
+      },
+      "rights": {
+        "text": "Use of this item is provided for non-commercial, personal, educational, and research use only. Florida State University Libraries is providing access to these materials for educational and research purposes and makes no warranty with regard to their use for other purposes. The written permission of the copyright owners and/or other rights holders (such as holders of publicity and/or privacy rights) is required for distribution, reproduction, or other use of protected items beyond that allowed by fair use or other statutory exemptions (see Title 17, U.S.C.). For information about the copyright and reproduction rights for this item, please contact Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida: https://www.lib.fsu.edu/department/special-collections-archives.",
+        "@id": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      },
+      "title": "Berwick Regiment list of revenue and expenses. 1771 to 1772",
+      "identifier": {
+        "text": "MSS 20110329_b1_s3_i32",
+        "@id": "http://purl.flvc.org/fcla/dt/3180292"
+      },
+      "extent": "2 p.",
+      "publisher": "None",
+      "date": {
+        "begin": "1772",
+        "end": "1772",
+        "displayDate": "1772"
+      },
+      "type": "text",
+      "alternative": [],
+      "genre": {
+        "name": "Receipts"
+      },
+      "language": [
+        {
+          "name": "French"
+        }
+      ]
+    },
+    "dataProvider": "Florida State University Libraries",
+    "aggregatedCHO": "#sourceResource",
+    "provider": {
+      "name": "TO BE DETERMINED",
+      "@id": "DPLA provides?"
+    },
+    "@context": "http://api.dp.la/items/context",
+    "isShownAt": "http://purl.flvc.org/fcla/dt/3180292",
+    "preview": "http://fsu.digital.flvc.org/islandora/object/fsu:6632/datastream/TN/view"
+  },
+  {
+    "sourceResource": {
+      "description": [
+        "Third edition of \"The Old Franciscan\" that includes sketches of flowers on the cover. The journal discusses the idea that monarchies are built upon deceit and corruption while republics are more virtuous."
+      ],
+      "collection": {
+        "name": "French Revolution Collection on Camille Desmoulins, Lucile Duplessis, and Arthur Dillon, 1702-1876",
+        "host": "Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida.",
+        "_:id": "http://purl.fcla.edu/fsu/MSS_2011-0329"
+      },
+      "creator": [
+        {
+          "name": "Desmoulins, Camille 1760-1794",
+          "@id": "http://id.loc.gov/authorities/names/n85242196"
+        }
+      ],
+      "rights": {
+        "text": "Use of this item is provided for non-commercial, personal, educational, and research use only. Florida State University Libraries is providing access to these materials for educational and research purposes and makes no warranty with regard to their use for other purposes. The written permission of the copyright owners and/or other rights holders (such as holders of publicity and/or privacy rights) is required for distribution, reproduction, or other use of protected items beyond that allowed by fair use or other statutory exemptions (see Title 17, U.S.C.). For information about the copyright and reproduction rights for this item, please contact Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida: https://www.lib.fsu.edu/department/special-collections-archives.",
+        "@id": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      },
+      "title": "Le Vieux Cordelier",
+      "identifier": {
+        "text": "MSS 20110329_b1_s4_ss1_i3",
+        "@id": "http://purl.flvc.org/fcla/dt/3180303"
+      },
+      "extent": "25 p.",
+      "publisher": "None",
+      "date": {
+        "begin": "1793",
+        "end": "1793",
+        "displayDate": "1793"
+      },
+      "type": "text",
+      "subject": [
+        {
+          "name": "Revolutionary literature, French",
+          "@id": "http://id.loc.gov/authorities/subjects/sh87000416"
+        },
+        {
+          "name": "Jacobins",
+          "@id": "http://id.loc.gov/authorities/subjects/sh85069215"
+        }
+      ],
+      "alternative": [
+        "The old franciscan"
+      ],
+      "genre": {
+        "name": "Journals"
+      },
+      "language": [
+        {
+          "name": "French"
+        }
+      ]
+    },
+    "dataProvider": "Florida State University Libraries",
+    "aggregatedCHO": "#sourceResource",
+    "provider": {
+      "name": "TO BE DETERMINED",
+      "@id": "DPLA provides?"
+    },
+    "@context": "http://api.dp.la/items/context",
+    "isShownAt": "http://purl.flvc.org/fcla/dt/3180303",
+    "preview": "http://fsu.digital.flvc.org/islandora/object/fsu:6643/datastream/TN/view"
+  },
+  {
+    "sourceResource": {
+      "description": [
+        {
+          "Summary": "Letter written by General Arthur Dillon concerning his imprisonment and the need for a French Republic."
+        }
+      ],
+      "collection": {
+        "name": "French Revolution Collection on Camille Desmoulins, Lucile Duplessis, and Arthur Dillon, 1702-1876",
+        "host": "Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida.",
+        "_:id": "http://purl.fcla.edu/fsu/MSS_2011-0329"
+      },
+      "creator": [
+        {
+          "name": "Dillon, Arthur, comte 1750-1794",
+          "@id": "http://id.loc.gov/authorities/names/nr2001040126"
+        }
+      ],
+      "rights": {
+        "text": "Use of this item is provided for non-commercial, personal, educational, and research use only. Florida State University Libraries is providing access to these materials for educational and research purposes and makes no warranty with regard to their use for other purposes. The written permission of the copyright owners and/or other rights holders (such as holders of publicity and/or privacy rights) is required for distribution, reproduction, or other use of protected items beyond that allowed by fair use or other statutory exemptions (see Title 17, U.S.C.). For information about the copyright and reproduction rights for this item, please contact Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida: https://www.lib.fsu.edu/department/special-collections-archives.",
+        "@id": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      },
+      "title": "Letter from Arthur Dillon to Camille Desmoulins",
+      "identifier": {
+        "text": "MSS 20110329_b1_s2",
+        "@id": "http://purl.flvc.org/fcla/dt/3180304"
+      },
+      "extent": "3 p.",
+      "publisher": "None",
+      "date": {
+        "begin": "1793-07-26",
+        "end": "1793-07-26",
+        "displayDate": "1793-07-26"
+      },
+      "type": "text",
+      "subject": [
+        {
+          "name": "Desmoulins, Camille 1760-1794",
+          "@id": "http://id.loc.gov/authorities/names/n85242196"
+        }
+      ],
+      "alternative": [],
+      "genre": {
+        "name": "Letter"
+      },
+      "language": [
+        {
+          "name": "French"
+        }
+      ]
+    },
+    "dataProvider": "Florida State University Libraries",
+    "aggregatedCHO": "#sourceResource",
+    "provider": {
+      "name": "TO BE DETERMINED",
+      "@id": "DPLA provides?"
+    },
+    "@context": "http://api.dp.la/items/context",
+    "isShownAt": "http://purl.flvc.org/fcla/dt/3180304",
+    "preview": "http://fsu.digital.flvc.org/islandora/object/fsu:6644/datastream/TN/view"
+  },
+  {
+    "sourceResource": {
+      "description": [
+        {
+          "Summary": "Note to the volunteers in Lieutenant Colonel O'Kennelly's regiment, including a seal of the French army. Most of the letter is illegible."
+        }
+      ],
+      "collection": {
+        "name": "French Revolution Collection on Camille Desmoulins, Lucile Duplessis, and Arthur Dillon, 1702-1876",
+        "host": "Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida.",
+        "_:id": "http://purl.fcla.edu/fsu/MSS_2011-0329"
+      },
+      "rights": {
+        "text": "Use of this item is provided for non-commercial, personal, educational, and research use only. Florida State University Libraries is providing access to these materials for educational and research purposes and makes no warranty with regard to their use for other purposes. The written permission of the copyright owners and/or other rights holders (such as holders of publicity and/or privacy rights) is required for distribution, reproduction, or other use of protected items beyond that allowed by fair use or other statutory exemptions (see Title 17, U.S.C.). For information about the copyright and reproduction rights for this item, please contact Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida: https://www.lib.fsu.edu/department/special-collections-archives.",
+        "@id": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      },
+      "title": "Note from Lieutenant Colonel O'Kennelly",
+      "identifier": {
+        "text": "MSS 20110329_b1_s3_i14",
+        "@id": "http://purl.flvc.org/fcla/dt/3180302"
+      },
+      "extent": "1 p.",
+      "publisher": "None",
+      "date": {
+        "begin": "1766-04-19",
+        "end": "1766-04-19",
+        "displayDate": "1766-04-19"
+      },
+      "type": "text",
+      "subject": [
+        {
+          "name": "France--History--18th century",
+          "@id": "http://id.loc.gov/authorities/subjects/sh85051305"
+        }
+      ],
+      "alternative": [],
+      "genre": {
+        "name": "Notes"
+      },
+      "language": [
+        {
+          "name": "French"
+        }
+      ]
+    },
+    "dataProvider": "Florida State University Libraries",
+    "aggregatedCHO": "#sourceResource",
+    "provider": {
+      "name": "TO BE DETERMINED",
+      "@id": "DPLA provides?"
+    },
+    "@context": "http://api.dp.la/items/context",
+    "isShownAt": "http://purl.flvc.org/fcla/dt/3180302",
+    "preview": "http://fsu.digital.flvc.org/islandora/object/fsu:6642/datastream/TN/view"
+  },
+  {
+    "sourceResource": {
+      "description": [
+        {
+          "Summary": "Letter written to Arthur Donnelly Irlandais. Most of the letter is illegible."
+        }
+      ],
+      "collection": {
+        "name": "French Revolution Collection on Camille Desmoulins, Lucile Duplessis, and Arthur Dillon, 1702-1876",
+        "host": "Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida.",
+        "_:id": "http://purl.fcla.edu/fsu/MSS_2011-0329"
+      },
+      "rights": {
+        "text": "Use of this item is provided for non-commercial, personal, educational, and research use only. Florida State University Libraries is providing access to these materials for educational and research purposes and makes no warranty with regard to their use for other purposes. The written permission of the copyright owners and/or other rights holders (such as holders of publicity and/or privacy rights) is required for distribution, reproduction, or other use of protected items beyond that allowed by fair use or other statutory exemptions (see Title 17, U.S.C.). For information about the copyright and reproduction rights for this item, please contact Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida: https://www.lib.fsu.edu/department/special-collections-archives.",
+        "@id": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      },
+      "title": "Letter to Arthur Donnelly Irlandais",
+      "identifier": {
+        "text": "MSS 20110329_b1_s3_i15",
+        "@id": "http://purl.flvc.org/fcla/dt/3180311"
+      },
+      "extent": "3 p.",
+      "publisher": "None",
+      "date": {
+        "begin": "1714-03-25",
+        "end": "1714-03-25",
+        "displayDate": "1714-03-25"
+      },
+      "type": "text",
+      "subject": [
+        {
+          "name": "France--History--18th century",
+          "@id": "http://id.loc.gov/authorities/subjects/sh85051305"
+        }
+      ],
+      "alternative": [],
+      "genre": {
+        "name": "Letter"
+      },
+      "language": [
+        {
+          "name": "French"
+        }
+      ]
+    },
+    "dataProvider": "Florida State University Libraries",
+    "aggregatedCHO": "#sourceResource",
+    "provider": {
+      "name": "TO BE DETERMINED",
+      "@id": "DPLA provides?"
+    },
+    "@context": "http://api.dp.la/items/context",
+    "isShownAt": "http://purl.flvc.org/fcla/dt/3180311",
+    "preview": "http://fsu.digital.flvc.org/islandora/object/fsu:6651/datastream/TN/view"
+  },
+  {
+    "sourceResource": {
+      "description": [
+        {
+          "Summary": "Note written by Surgeon-Major LeGross, who was part of Arthur Dillon's regiment, concerning the surgical staff and Charles Moy from the infantry."
+        }
+      ],
+      "collection": {
+        "name": "French Revolution Collection on Camille Desmoulins, Lucile Duplessis, and Arthur Dillon, 1702-1876",
+        "host": "Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida.",
+        "_:id": "http://purl.fcla.edu/fsu/MSS_2011-0329"
+      },
+      "rights": {
+        "text": "Use of this item is provided for non-commercial, personal, educational, and research use only. Florida State University Libraries is providing access to these materials for educational and research purposes and makes no warranty with regard to their use for other purposes. The written permission of the copyright owners and/or other rights holders (such as holders of publicity and/or privacy rights) is required for distribution, reproduction, or other use of protected items beyond that allowed by fair use or other statutory exemptions (see Title 17, U.S.C.). For information about the copyright and reproduction rights for this item, please contact Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida: https://www.lib.fsu.edu/department/special-collections-archives.",
+        "@id": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      },
+      "title": "Note from Surgeon-Major LeGros regarding Charles Moy",
+      "identifier": {
+        "text": "MSS 20110329_b1_s3_i6",
+        "@id": "http://purl.flvc.org/fcla/dt/3180310"
+      },
+      "extent": "1 p.",
+      "publisher": "None",
+      "date": {
+        "begin": "1784",
+        "end": "1784",
+        "displayDate": "1784"
+      },
+      "type": "text",
+      "subject": [
+        {
+          "name": "France--History--18th century",
+          "@id": "http://id.loc.gov/authorities/subjects/sh85051305"
+        }
+      ],
+      "alternative": [],
+      "genre": {
+        "name": "Notes"
+      },
+      "language": [
+        {
+          "name": "French"
+        }
+      ]
+    },
+    "dataProvider": "Florida State University Libraries",
+    "aggregatedCHO": "#sourceResource",
+    "provider": {
+      "name": "TO BE DETERMINED",
+      "@id": "DPLA provides?"
+    },
+    "@context": "http://api.dp.la/items/context",
+    "isShownAt": "http://purl.flvc.org/fcla/dt/3180310",
+    "preview": "http://fsu.digital.flvc.org/islandora/object/fsu:6650/datastream/TN/view"
+  },
+  {
+    "sourceResource": {
+      "description": [
+        "Fifth edition of \"The Old Franciscan\" that includes sketches of flowers on the cover. This edition describes why Camille Desmoulins felt he needed to write a political journal and support the Republic and the Jacobins."
+      ],
+      "collection": {
+        "name": "French Revolution Collection on Camille Desmoulins, Lucile Duplessis, and Arthur Dillon, 1702-1876",
+        "host": "Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida.",
+        "_:id": "http://purl.fcla.edu/fsu/MSS_2011-0329"
+      },
+      "creator": [
+        {
+          "name": "Desmoulins, Camille 1760-1794",
+          "@id": "http://id.loc.gov/authorities/names/n85242196"
+        }
+      ],
+      "rights": {
+        "text": "Use of this item is provided for non-commercial, personal, educational, and research use only. Florida State University Libraries is providing access to these materials for educational and research purposes and makes no warranty with regard to their use for other purposes. The written permission of the copyright owners and/or other rights holders (such as holders of publicity and/or privacy rights) is required for distribution, reproduction, or other use of protected items beyond that allowed by fair use or other statutory exemptions (see Title 17, U.S.C.). For information about the copyright and reproduction rights for this item, please contact Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida: https://www.lib.fsu.edu/department/special-collections-archives.",
+        "@id": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      },
+      "title": "Le Vieux Cordelier",
+      "identifier": {
+        "text": "MSS 20110329_b1_s4_ss1_i5",
+        "@id": "http://purl.flvc.org/fcla/dt/3180312"
+      },
+      "extent": "56 p.",
+      "publisher": "None",
+      "date": {
+        "begin": "1793",
+        "end": "1793",
+        "displayDate": "1793"
+      },
+      "type": "text",
+      "subject": [
+        {
+          "name": "Revolutionary literature, French",
+          "@id": "http://id.loc.gov/authorities/subjects/sh87000416"
+        },
+        {
+          "name": "Jacobins",
+          "@id": "http://id.loc.gov/authorities/subjects/sh85069215"
+        }
+      ],
+      "alternative": [
+        "The old franciscan"
+      ],
+      "genre": {
+        "name": "Journals"
+      },
+      "language": [
+        {
+          "name": "French"
+        }
+      ]
+    },
+    "dataProvider": "Florida State University Libraries",
+    "aggregatedCHO": "#sourceResource",
+    "provider": {
+      "name": "TO BE DETERMINED",
+      "@id": "DPLA provides?"
+    },
+    "@context": "http://api.dp.la/items/context",
+    "isShownAt": "http://purl.flvc.org/fcla/dt/3180312",
+    "preview": "http://fsu.digital.flvc.org/islandora/object/fsu:6652/datastream/TN/view"
+  },
+  {
+    "sourceResource": {
+      "description": [
+        "Sixth edition of \"The Old Franciscan\" that includes sketches of flowers on the cover and claims that the monarchy cannot bring freedom to people the way a republic can."
+      ],
+      "collection": {
+        "name": "French Revolution Collection on Camille Desmoulins, Lucile Duplessis, and Arthur Dillon, 1702-1876",
+        "host": "Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida.",
+        "_:id": "http://purl.fcla.edu/fsu/MSS_2011-0329"
+      },
+      "creator": [
+        {
+          "name": "Desmoulins, Camille 1760-1794",
+          "@id": "http://id.loc.gov/authorities/names/n85242196"
+        }
+      ],
+      "rights": {
+        "text": "Use of this item is provided for non-commercial, personal, educational, and research use only. Florida State University Libraries is providing access to these materials for educational and research purposes and makes no warranty with regard to their use for other purposes. The written permission of the copyright owners and/or other rights holders (such as holders of publicity and/or privacy rights) is required for distribution, reproduction, or other use of protected items beyond that allowed by fair use or other statutory exemptions (see Title 17, U.S.C.). For information about the copyright and reproduction rights for this item, please contact Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida: https://www.lib.fsu.edu/department/special-collections-archives.",
+        "@id": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      },
+      "title": "Le Vieux Cordelier",
+      "identifier": {
+        "text": "MSS 20110329_b1_s4_ss1_i6",
+        "@id": "http://purl.flvc.org/fcla/dt/3180313"
+      },
+      "extent": "20 p.",
+      "publisher": "None",
+      "date": {
+        "begin": "1794",
+        "end": "1794",
+        "displayDate": "1794"
+      },
+      "type": "text",
+      "subject": [
+        {
+          "name": "Revolutionary literature, French",
+          "@id": "http://id.loc.gov/authorities/subjects/sh87000416"
+        },
+        {
+          "name": "Jacobins",
+          "@id": "http://id.loc.gov/authorities/subjects/sh85069215"
+        }
+      ],
+      "alternative": [
+        "The old franciscan"
+      ],
+      "genre": {
+        "name": "Journals"
+      },
+      "language": [
+        {
+          "name": "French"
+        }
+      ]
+    },
+    "dataProvider": "Florida State University Libraries",
+    "aggregatedCHO": "#sourceResource",
+    "provider": {
+      "name": "TO BE DETERMINED",
+      "@id": "DPLA provides?"
+    },
+    "@context": "http://api.dp.la/items/context",
+    "isShownAt": "http://purl.flvc.org/fcla/dt/3180313",
+    "preview": "http://fsu.digital.flvc.org/islandora/object/fsu:6653/datastream/TN/view"
+  },
+  {
+    "sourceResource": {
+      "description": [
+        {
+          "Summary": "Note written by Surgeon-Major LeGros, who was a member of Arthur Dillon's regiment, that discusses the surgical staff."
+        }
+      ],
+      "collection": {
+        "name": "French Revolution Collection on Camille Desmoulins, Lucile Duplessis, and Arthur Dillon, 1702-1876",
+        "host": "Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida.",
+        "_:id": "http://purl.fcla.edu/fsu/MSS_2011-0329"
+      },
+      "rights": {
+        "text": "Use of this item is provided for non-commercial, personal, educational, and research use only. Florida State University Libraries is providing access to these materials for educational and research purposes and makes no warranty with regard to their use for other purposes. The written permission of the copyright owners and/or other rights holders (such as holders of publicity and/or privacy rights) is required for distribution, reproduction, or other use of protected items beyond that allowed by fair use or other statutory exemptions (see Title 17, U.S.C.). For information about the copyright and reproduction rights for this item, please contact Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida: https://www.lib.fsu.edu/department/special-collections-archives.",
+        "@id": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      },
+      "title": "Note from Surgeon-Major LeGros",
+      "identifier": {
+        "text": "MSS 20110329_b1_s3_i2",
+        "@id": "http://purl.flvc.org/fcla/dt/3180314"
+      },
+      "extent": "1 p.",
+      "publisher": "None",
+      "date": {
+        "begin": "1784-08-11",
+        "end": "1784-08-11",
+        "displayDate": "1784-08-11"
+      },
+      "type": "text",
+      "subject": [
+        {
+          "name": "France--History--18th century",
+          "@id": "http://id.loc.gov/authorities/subjects/sh85051305"
+        }
+      ],
+      "alternative": [],
+      "genre": {
+        "name": "Notes"
+      },
+      "language": [
+        {
+          "name": "French"
+        }
+      ]
+    },
+    "dataProvider": "Florida State University Libraries",
+    "aggregatedCHO": "#sourceResource",
+    "provider": {
+      "name": "TO BE DETERMINED",
+      "@id": "DPLA provides?"
+    },
+    "@context": "http://api.dp.la/items/context",
+    "isShownAt": "http://purl.flvc.org/fcla/dt/3180314",
+    "preview": "http://fsu.digital.flvc.org/islandora/object/fsu:6654/datastream/TN/view"
+  },
+  {
+    "sourceResource": {
+      "description": [
+        "Second edition of \"The Old Franciscan\" written by Camille Desmoulins that argues against the Girondins and in favor of the Jacobins and uses specific quotes, allusions, and examples to do so."
+      ],
+      "collection": {
+        "name": "French Revolution Collection on Camille Desmoulins, Lucile Duplessis, and Arthur Dillon, 1702-1876",
+        "host": "Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida.",
+        "_:id": "http://purl.fcla.edu/fsu/MSS_2011-0329"
+      },
+      "creator": [
+        {
+          "name": "Desmoulins, Camille 1760-1794",
+          "@id": "http://id.loc.gov/authorities/names/n85242196"
+        }
+      ],
+      "rights": {
+        "text": "Use of this item is provided for non-commercial, personal, educational, and research use only. Florida State University Libraries is providing access to these materials for educational and research purposes and makes no warranty with regard to their use for other purposes. The written permission of the copyright owners and/or other rights holders (such as holders of publicity and/or privacy rights) is required for distribution, reproduction, or other use of protected items beyond that allowed by fair use or other statutory exemptions (see Title 17, U.S.C.). For information about the copyright and reproduction rights for this item, please contact Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida: https://www.lib.fsu.edu/department/special-collections-archives.",
+        "@id": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      },
+      "title": "Le Vieux Cordelier",
+      "identifier": {
+        "text": "MSS 20110329_b1_s4_ss1_i2",
+        "@id": "http://purl.flvc.org/fcla/dt/3180316"
+      },
+      "extent": "16 p.",
+      "publisher": "None",
+      "date": {
+        "begin": "1793",
+        "end": "1793",
+        "displayDate": "1793"
+      },
+      "type": "text",
+      "subject": [
+        {
+          "name": "Revolutionary literature, French",
+          "@id": "http://id.loc.gov/authorities/subjects/sh87000416"
+        },
+        {
+          "name": "Jacobins",
+          "@id": "http://id.loc.gov/authorities/subjects/sh85069215"
+        }
+      ],
+      "alternative": [
+        "The old franciscan"
+      ],
+      "genre": {
+        "name": "Journals"
+      },
+      "language": [
+        {
+          "name": "French"
+        }
+      ]
+    },
+    "dataProvider": "Florida State University Libraries",
+    "aggregatedCHO": "#sourceResource",
+    "provider": {
+      "name": "TO BE DETERMINED",
+      "@id": "DPLA provides?"
+    },
+    "@context": "http://api.dp.la/items/context",
+    "isShownAt": "http://purl.flvc.org/fcla/dt/3180316",
+    "preview": "http://fsu.digital.flvc.org/islandora/object/fsu:6656/datastream/TN/view"
+  },
+  {
+    "sourceResource": {
+      "description": [
+        {
+          "Summary": "Letter from the Lieutenant of Lally-Toldendal to Monsieur Baron concerning the French Republic."
+        }
+      ],
+      "collection": {
+        "name": "French Revolution Collection on Camille Desmoulins, Lucile Duplessis, and Arthur Dillon, 1702-1876",
+        "host": "Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida.",
+        "_:id": "http://purl.fcla.edu/fsu/MSS_2011-0329"
+      },
+      "creator": [
+        {
+          "name": "Lally-Tolendal, Trophime-Gerard, marquis de 1751-1830",
+          "@id": "http://id.loc.gov/authorities/names/n84005257"
+        }
+      ],
+      "rights": {
+        "text": "Use of this item is provided for non-commercial, personal, educational, and research use only. Florida State University Libraries is providing access to these materials for educational and research purposes and makes no warranty with regard to their use for other purposes. The written permission of the copyright owners and/or other rights holders (such as holders of publicity and/or privacy rights) is required for distribution, reproduction, or other use of protected items beyond that allowed by fair use or other statutory exemptions (see Title 17, U.S.C.). For information about the copyright and reproduction rights for this item, please contact Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida: https://www.lib.fsu.edu/department/special-collections-archives.",
+        "@id": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      },
+      "title": "Letter from Lieutenant of Lally-Tolendal",
+      "identifier": {
+        "text": "MSS 20110329_b1_s3_i17",
+        "@id": "http://purl.flvc.org/fcla/dt/3180317"
+      },
+      "extent": "2 p.",
+      "publisher": "None",
+      "date": {
+        "begin": "1815",
+        "end": "1815",
+        "displayDate": "1815"
+      },
+      "type": "text",
+      "subject": [
+        {
+          "name": "France--History--19th century",
+          "@id": "http://id.loc.gov/authorities/subjects/sh85051396"
+        }
+      ],
+      "alternative": [],
+      "genre": {
+        "name": "Letter"
+      },
+      "language": [
+        {
+          "name": "French"
+        }
+      ]
+    },
+    "dataProvider": "Florida State University Libraries",
+    "aggregatedCHO": "#sourceResource",
+    "provider": {
+      "name": "TO BE DETERMINED",
+      "@id": "DPLA provides?"
+    },
+    "@context": "http://api.dp.la/items/context",
+    "isShownAt": "http://purl.flvc.org/fcla/dt/3180317",
+    "preview": "http://fsu.digital.flvc.org/islandora/object/fsu:6657/datastream/TN/view"
+  },
+  {
+    "sourceResource": {
+      "description": [
+        "Seventh edition of \"The Old Franciscan,\" which argues against those who favor monarchy and supports those who favor republic. This journal uses many specific references to Classical authors."
+      ],
+      "collection": {
+        "name": "French Revolution Collection on Camille Desmoulins, Lucile Duplessis, and Arthur Dillon, 1702-1876",
+        "host": "Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida.",
+        "_:id": "http://purl.fcla.edu/fsu/MSS_2011-0329"
+      },
+      "creator": [
+        {
+          "name": "Desmoulins, Camille 1760-1794",
+          "@id": "http://id.loc.gov/authorities/names/n85242196"
+        }
+      ],
+      "rights": {
+        "text": "Use of this item is provided for non-commercial, personal, educational, and research use only. Florida State University Libraries is providing access to these materials for educational and research purposes and makes no warranty with regard to their use for other purposes. The written permission of the copyright owners and/or other rights holders (such as holders of publicity and/or privacy rights) is required for distribution, reproduction, or other use of protected items beyond that allowed by fair use or other statutory exemptions (see Title 17, U.S.C.). For information about the copyright and reproduction rights for this item, please contact Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida: https://www.lib.fsu.edu/department/special-collections-archives.",
+        "@id": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      },
+      "title": "Le Vieux Cordelier",
+      "identifier": {
+        "text": "MSS 20110329_b1_s4_ss1_i7",
+        "@id": "http://purl.flvc.org/fcla/dt/3180318"
+      },
+      "extent": "56 p.",
+      "publisher": "None",
+      "date": {
+        "begin": "1794",
+        "end": "1794",
+        "displayDate": "1794"
+      },
+      "type": "text",
+      "subject": [
+        {
+          "name": "Revolutionary literature, French",
+          "@id": "http://id.loc.gov/authorities/subjects/sh87000416"
+        },
+        {
+          "name": "Jacobins",
+          "@id": "http://id.loc.gov/authorities/subjects/sh85069215"
+        }
+      ],
+      "alternative": [
+        "The old franciscan"
+      ],
+      "genre": {
+        "name": "Journals"
+      },
+      "language": [
+        {
+          "name": "French"
+        }
+      ]
+    },
+    "dataProvider": "Florida State University Libraries",
+    "aggregatedCHO": "#sourceResource",
+    "provider": {
+      "name": "TO BE DETERMINED",
+      "@id": "DPLA provides?"
+    },
+    "@context": "http://api.dp.la/items/context",
+    "isShownAt": "http://purl.flvc.org/fcla/dt/3180318",
+    "preview": "http://fsu.digital.flvc.org/islandora/object/fsu:6658/datastream/TN/view"
+  },
+  {
+    "sourceResource": {
+      "description": [
+        {
+          "Summary": "Document written on behalf of the National Assembly, stating that, by the motion of a member, a decree that Arthur Dillon lost the confidence of the nation must be suspended."
+        }
+      ],
+      "collection": {
+        "name": "French Revolution Collection on Camille Desmoulins, Lucile Duplessis, and Arthur Dillon, 1702-1876",
+        "host": "Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida.",
+        "_:id": "http://purl.fcla.edu/fsu/MSS_2011-0329"
+      },
+      "rights": {
+        "text": "Use of this item is provided for non-commercial, personal, educational, and research use only. Florida State University Libraries is providing access to these materials for educational and research purposes and makes no warranty with regard to their use for other purposes. The written permission of the copyright owners and/or other rights holders (such as holders of publicity and/or privacy rights) is required for distribution, reproduction, or other use of protected items beyond that allowed by fair use or other statutory exemptions (see Title 17, U.S.C.). For information about the copyright and reproduction rights for this item, please contact Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida: https://www.lib.fsu.edu/department/special-collections-archives.",
+        "@id": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      },
+      "title": "Law: Arthur Dillon and the National Assembly",
+      "identifier": {
+        "text": "MSS 20110329_b1_s3_i28",
+        "@id": "http://purl.flvc.org/fcla/dt/3180315"
+      },
+      "extent": "2 p.",
+      "publisher": "None",
+      "date": {
+        "begin": "1792",
+        "end": "1792",
+        "displayDate": "1792"
+      },
+      "type": "text",
+      "subject": [
+        {
+          "name": "Dillon, Arthur, comte 1750-1794",
+          "@id": "http://id.loc.gov/authorities/names/nr2001040126"
+        },
+        {
+          "name": "France--History--18th century",
+          "@id": "http://id.loc.gov/authorities/subjects/sh85051305"
+        }
+      ],
+      "alternative": [],
+      "genre": {
+        "name": "Journals"
+      },
+      "language": [
+        {
+          "name": "French"
+        }
+      ]
+    },
+    "dataProvider": "Florida State University Libraries",
+    "aggregatedCHO": "#sourceResource",
+    "provider": {
+      "name": "TO BE DETERMINED",
+      "@id": "DPLA provides?"
+    },
+    "@context": "http://api.dp.la/items/context",
+    "isShownAt": "http://purl.flvc.org/fcla/dt/3180315",
+    "preview": "http://fsu.digital.flvc.org/islandora/object/fsu:6655/datastream/TN/view"
+  },
+  {
+    "sourceResource": {
+      "description": [
+        "Letter from the office of the Department of War under King Louis XVIII awarding Dearron Deserennet the Order of the Knight. The notice is signed by the secretary of the Department of War and bears the king's coat of arms."
+      ],
+      "collection": {
+        "name": "French Revolution Collection on Camille Desmoulins, Lucile Duplessis, and Arthur Dillon, 1702-1876",
+        "host": "Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida.",
+        "_:id": "http://purl.fcla.edu/fsu/MSS_2011-0329"
+      },
+      "rights": {
+        "text": "Use of this item is provided for non-commercial, personal, educational, and research use only. Florida State University Libraries is providing access to these materials for educational and research purposes and makes no warranty with regard to their use for other purposes. The written permission of the copyright owners and/or other rights holders (such as holders of publicity and/or privacy rights) is required for distribution, reproduction, or other use of protected items beyond that allowed by fair use or other statutory exemptions (see Title 17, U.S.C.). For information about the copyright and reproduction rights for this item, please contact Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida: https://www.lib.fsu.edu/department/special-collections-archives.",
+        "@id": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      },
+      "title": "Notice from the department of war",
+      "identifier": {
+        "text": "MSS 20110329_b1_s3_i22",
+        "@id": "http://purl.flvc.org/fcla/dt/3180319"
+      },
+      "extent": "1 p.",
+      "publisher": "None",
+      "date": {
+        "begin": "1816-12-11",
+        "end": "1816-12-11",
+        "displayDate": "1816-12-11"
+      },
+      "type": "text",
+      "subject": [
+        {
+          "name": "Monarchy--France--History",
+          "@id": "http://id.loc.gov/authorities/subjects/sh2010101358"
+        }
+      ],
+      "alternative": [],
+      "genre": {
+        "name": "Letter"
+      },
+      "language": [
+        {
+          "name": "French"
+        }
+      ]
+    },
+    "dataProvider": "Florida State University Libraries",
+    "aggregatedCHO": "#sourceResource",
+    "provider": {
+      "name": "TO BE DETERMINED",
+      "@id": "DPLA provides?"
+    },
+    "@context": "http://api.dp.la/items/context",
+    "isShownAt": "http://purl.flvc.org/fcla/dt/3180319",
+    "preview": "http://fsu.digital.flvc.org/islandora/object/fsu:6659/datastream/TN/view"
+  },
+  {
+    "sourceResource": {
+      "description": [
+        {
+          "Summary": "Book that is named \"The red book,\" written by Lucile Duplessis, wife of Camille Desmoulins. The inscriptions at the front state who the book was written by and that in 1834, it was given to Lucile Duplessis's sister, and the remainder of the book contains poems written by Lucile Duplessis."
+        }
+      ],
+      "collection": {
+        "name": "French Revolution Collection on Camille Desmoulins, Lucile Duplessis, and Arthur Dillon, 1702-1876",
+        "host": "Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida.",
+        "_:id": "http://purl.fcla.edu/fsu/MSS_2011-0329"
+      },
+      "creator": [
+        {
+          "name": "Desmoulins, Lucile 1770 or 71-1794",
+          "@id": "http://id.loc.gov/authorities/names/n85242197"
+        }
+      ],
+      "rights": {
+        "text": "Use of this item is provided for non-commercial, personal, educational, and research use only. Florida State University Libraries is providing access to these materials for educational and research purposes and makes no warranty with regard to their use for other purposes. The written permission of the copyright owners and/or other rights holders (such as holders of publicity and/or privacy rights) is required for distribution, reproduction, or other use of protected items beyond that allowed by fair use or other statutory exemptions (see Title 17, U.S.C.). For information about the copyright and reproduction rights for this item, please contact Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida: https://www.lib.fsu.edu/department/special-collections-archives.",
+        "@id": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      },
+      "title": "Notebook of Lucile Duplessis Desmoulins",
+      "identifier": {
+        "text": "MSS 20110329_b1_s1",
+        "@id": "http://purl.flvc.org/fcla/dt/3180320"
+      },
+      "extent": "26 p.",
+      "publisher": "None",
+      "date": {
+        "begin": "1771",
+        "end": "1774",
+        "displayDate": "1771 - 1774"
+      },
+      "type": "text",
+      "alternative": [
+        "The red book"
+      ],
+      "genre": {
+        "name": "Books"
+      },
+      "language": [
+        {
+          "name": "French"
+        }
+      ]
+    },
+    "dataProvider": "Florida State University Libraries",
+    "aggregatedCHO": "#sourceResource",
+    "provider": {
+      "name": "TO BE DETERMINED",
+      "@id": "DPLA provides?"
+    },
+    "@context": "http://api.dp.la/items/context",
+    "isShownAt": "http://purl.flvc.org/fcla/dt/3180320",
+    "preview": "http://fsu.digital.flvc.org/islandora/object/fsu:6660/datastream/TN/view"
+  },
+  {
+    "sourceResource": {
+      "description": [
+        "Letter written by Camille Desmoulins, a member of the Paris Convention, to General Dillon, who was imprisoned at the time. This document also includes the letter from Dillon informing Desmoulins and the Convention of his wrongful imprisonment and Desmoulins's response."
+      ],
+      "collection": {
+        "name": "French Revolution Collection on Camille Desmoulins, Lucile Duplessis, and Arthur Dillon, 1702-1876",
+        "host": "Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida.",
+        "_:id": "http://purl.fcla.edu/fsu/MSS_2011-0329"
+      },
+      "creator": [
+        {
+          "name": "Desmoulins, Camille 1760-1794",
+          "@id": "http://id.loc.gov/authorities/names/n85242196"
+        }
+      ],
+      "rights": {
+        "text": "Use of this item is provided for non-commercial, personal, educational, and research use only. Florida State University Libraries is providing access to these materials for educational and research purposes and makes no warranty with regard to their use for other purposes. The written permission of the copyright owners and/or other rights holders (such as holders of publicity and/or privacy rights) is required for distribution, reproduction, or other use of protected items beyond that allowed by fair use or other statutory exemptions (see Title 17, U.S.C.). For information about the copyright and reproduction rights for this item, please contact Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida: https://www.lib.fsu.edu/department/special-collections-archives.",
+        "@id": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      },
+      "title": "Lettre de Camille Desmoulins, Depute de Paris a la Convention, Au General Dillon, En prison aux Madelonettes.",
+      "identifier": {
+        "text": "MSS 20110329_b1_s4_ss3",
+        "@id": "http://purl.flvc.org/fcla/dt/3180321"
+      },
+      "extent": "59 p.",
+      "publisher": "None",
+      "date": {
+        "begin": "1793-07-08",
+        "end": "1793-07-08",
+        "displayDate": "1793-07-08"
+      },
+      "type": "text",
+      "subject": [
+        {
+          "name": "Dillon, Arthur, comte 1750-1794",
+          "@id": "http://id.loc.gov/authorities/names/nr2001040126"
+        },
+        {
+          "name": "Revolutionary literature, French",
+          "@id": "http://id.loc.gov/authorities/subjects/sh87000416"
+        }
+      ],
+      "alternative": [
+        "Letter from Camille Desmoulins to General Arthur Dillon"
+      ],
+      "genre": {
+        "name": "Letter"
+      },
+      "language": [
+        {
+          "name": "French"
+        }
+      ]
+    },
+    "dataProvider": "Florida State University Libraries",
+    "aggregatedCHO": "#sourceResource",
+    "provider": {
+      "name": "TO BE DETERMINED",
+      "@id": "DPLA provides?"
+    },
+    "@context": "http://api.dp.la/items/context",
+    "isShownAt": "http://purl.flvc.org/fcla/dt/3180321",
+    "preview": "http://fsu.digital.flvc.org/islandora/object/fsu:6661/datastream/TN/view"
+  },
+  {
+    "sourceResource": {
+      "description": [
+        {
+          "Summary": "Letter written by the superior officers of the Dillon Regiment urging that Sergeant Prudeaux be allowed to continue his services in the military."
+        }
+      ],
+      "collection": {
+        "name": "French Revolution Collection on Camille Desmoulins, Lucile Duplessis, and Arthur Dillon, 1702-1876",
+        "host": "Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida.",
+        "_:id": "http://purl.fcla.edu/fsu/MSS_2011-0329"
+      },
+      "rights": {
+        "text": "Use of this item is provided for non-commercial, personal, educational, and research use only. Florida State University Libraries is providing access to these materials for educational and research purposes and makes no warranty with regard to their use for other purposes. The written permission of the copyright owners and/or other rights holders (such as holders of publicity and/or privacy rights) is required for distribution, reproduction, or other use of protected items beyond that allowed by fair use or other statutory exemptions (see Title 17, U.S.C.). For information about the copyright and reproduction rights for this item, please contact Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida: https://www.lib.fsu.edu/department/special-collections-archives.",
+        "@id": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      },
+      "title": "Letter from the superior officers of the Dillon Regiment regarding Sergeant Prudeaux",
+      "identifier": {
+        "text": "MSS 20110329_b1_s3_i3",
+        "@id": "http://purl.flvc.org/fcla/dt/3180322"
+      },
+      "extent": "2 p.",
+      "publisher": "None",
+      "date": {
+        "begin": "1784-08",
+        "end": "1784-08",
+        "displayDate": "1784-08"
+      },
+      "type": "text",
+      "subject": [
+        {
+          "name": "France--History--18th century",
+          "@id": "http://id.loc.gov/authorities/subjects/sh85051305"
+        }
+      ],
+      "alternative": [],
+      "genre": {
+        "name": "Letter"
+      },
+      "language": [
+        {
+          "name": "French"
+        }
+      ]
+    },
+    "dataProvider": "Florida State University Libraries",
+    "aggregatedCHO": "#sourceResource",
+    "provider": {
+      "name": "TO BE DETERMINED",
+      "@id": "DPLA provides?"
+    },
+    "@context": "http://api.dp.la/items/context",
+    "isShownAt": "http://purl.flvc.org/fcla/dt/3180322",
+    "preview": "http://fsu.digital.flvc.org/islandora/object/fsu:6662/datastream/TN/view"
+  },
+  {
+    "sourceResource": {
+      "description": [
+        {
+          "Summary": "Short note from the Office of the Movement of the Troops concerning the Duke of Fitz-James and the regiment of the Irlandois infantry."
+        }
+      ],
+      "collection": {
+        "name": "French Revolution Collection on Camille Desmoulins, Lucile Duplessis, and Arthur Dillon, 1702-1876",
+        "host": "Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida.",
+        "_:id": "http://purl.fcla.edu/fsu/MSS_2011-0329"
+      },
+      "rights": {
+        "text": "Use of this item is provided for non-commercial, personal, educational, and research use only. Florida State University Libraries is providing access to these materials for educational and research purposes and makes no warranty with regard to their use for other purposes. The written permission of the copyright owners and/or other rights holders (such as holders of publicity and/or privacy rights) is required for distribution, reproduction, or other use of protected items beyond that allowed by fair use or other statutory exemptions (see Title 17, U.S.C.). For information about the copyright and reproduction rights for this item, please contact Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida: https://www.lib.fsu.edu/department/special-collections-archives.",
+        "@id": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      },
+      "title": "Note from the office of the movement of troops",
+      "identifier": {
+        "text": "MSS 20110329_b1_s3_i11",
+        "@id": "http://purl.flvc.org/fcla/dt/3180323"
+      },
+      "extent": "1 p.",
+      "publisher": "None",
+      "date": {
+        "begin": "1789-03-07",
+        "end": "1789-03-07",
+        "displayDate": "1789-03-07"
+      },
+      "type": "text",
+      "subject": [
+        {
+          "name": "Fitzjames, Charles de Fitzjames, duc de 1712-1787",
+          "@id": "http://id.loc.gov/authorities/names/nr2005026935"
+        },
+        {
+          "name": "France--History--18th century",
+          "@id": "http://id.loc.gov/authorities/subjects/sh85051305"
+        }
+      ],
+      "alternative": [],
+      "genre": {
+        "name": "Notes"
+      },
+      "language": [
+        {
+          "name": "French"
+        }
+      ]
+    },
+    "dataProvider": "Florida State University Libraries",
+    "aggregatedCHO": "#sourceResource",
+    "provider": {
+      "name": "TO BE DETERMINED",
+      "@id": "DPLA provides?"
+    },
+    "@context": "http://api.dp.la/items/context",
+    "isShownAt": "http://purl.flvc.org/fcla/dt/3180323",
+    "preview": "http://fsu.digital.flvc.org/islandora/object/fsu:6663/datastream/TN/view"
+  },
+  {
+    "sourceResource": {
+      "description": [
+        {
+          "Summary": "Document criticizing the way in which the National Assembly tried to suspend Arthur Dillon and others as members."
+        }
+      ],
+      "collection": {
+        "name": "French Revolution Collection on Camille Desmoulins, Lucile Duplessis, and Arthur Dillon, 1702-1876",
+        "host": "Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida.",
+        "_:id": "http://purl.fcla.edu/fsu/MSS_2011-0329"
+      },
+      "rights": {
+        "text": "Use of this item is provided for non-commercial, personal, educational, and research use only. Florida State University Libraries is providing access to these materials for educational and research purposes and makes no warranty with regard to their use for other purposes. The written permission of the copyright owners and/or other rights holders (such as holders of publicity and/or privacy rights) is required for distribution, reproduction, or other use of protected items beyond that allowed by fair use or other statutory exemptions (see Title 17, U.S.C.). For information about the copyright and reproduction rights for this item, please contact Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida: https://www.lib.fsu.edu/department/special-collections-archives.",
+        "@id": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      },
+      "title": "Law No. 1691: On attacks against M. Dillon and others",
+      "identifier": {
+        "text": "MSS 20110329_b1_s3_i29",
+        "@id": "http://purl.flvc.org/fcla/dt/3180324"
+      },
+      "extent": "2 p.",
+      "publisher": "None",
+      "date": {
+        "begin": "1792-05",
+        "end": "1792-05",
+        "displayDate": "1792-05"
+      },
+      "type": "text",
+      "subject": [
+        {
+          "name": "Dillon, Arthur, comte 1750-1794",
+          "@id": "http://id.loc.gov/authorities/names/nr2001040126"
+        },
+        {
+          "name": "France--History--18th century",
+          "@id": "http://id.loc.gov/authorities/subjects/sh85051305"
+        }
+      ],
+      "alternative": [],
+      "genre": {
+        "name": "Journals"
+      },
+      "language": [
+        {
+          "name": "French"
+        }
+      ]
+    },
+    "dataProvider": "Florida State University Libraries",
+    "aggregatedCHO": "#sourceResource",
+    "provider": {
+      "name": "TO BE DETERMINED",
+      "@id": "DPLA provides?"
+    },
+    "@context": "http://api.dp.la/items/context",
+    "isShownAt": "http://purl.flvc.org/fcla/dt/3180324",
+    "preview": "http://fsu.digital.flvc.org/islandora/object/fsu:6664/datastream/TN/view"
+  },
+  {
+    "sourceResource": {
+      "description": [
+        "Receipts listing purchases, expenses, and whom the purchases were made by the Berwick Regiment."
+      ],
+      "collection": {
+        "name": "French Revolution Collection on Camille Desmoulins, Lucile Duplessis, and Arthur Dillon, 1702-1876",
+        "host": "Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida.",
+        "_:id": "http://purl.fcla.edu/fsu/MSS_2011-0329"
+      },
+      "rights": {
+        "text": "Use of this item is provided for non-commercial, personal, educational, and research use only. Florida State University Libraries is providing access to these materials for educational and research purposes and makes no warranty with regard to their use for other purposes. The written permission of the copyright owners and/or other rights holders (such as holders of publicity and/or privacy rights) is required for distribution, reproduction, or other use of protected items beyond that allowed by fair use or other statutory exemptions (see Title 17, U.S.C.). For information about the copyright and reproduction rights for this item, please contact Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida: https://www.lib.fsu.edu/department/special-collections-archives.",
+        "@id": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      },
+      "title": "Berwick Regiment list of revenue and expenses. May, 1771 to May, 1772",
+      "identifier": {
+        "text": "MSS 20110329_b1_s3_i4",
+        "@id": "http://purl.flvc.org/fcla/dt/3180326"
+      },
+      "extent": "1 p.",
+      "publisher": "None",
+      "date": {
+        "begin": "1772",
+        "end": "1772",
+        "displayDate": "1772"
+      },
+      "type": "text",
+      "subject": [
+        {
+          "name": "Napoleon I, Emperor of the French, 1769-1821",
+          "@id": "http://id.loc.gov/authorities/names/n79054933"
+        }
+      ],
+      "alternative": [],
+      "genre": {
+        "name": "Receipts"
+      },
+      "language": [
+        {
+          "name": "French"
+        }
+      ]
+    },
+    "dataProvider": "Florida State University Libraries",
+    "aggregatedCHO": "#sourceResource",
+    "provider": {
+      "name": "TO BE DETERMINED",
+      "@id": "DPLA provides?"
+    },
+    "@context": "http://api.dp.la/items/context",
+    "isShownAt": "http://purl.flvc.org/fcla/dt/3180326",
+    "preview": "http://fsu.digital.flvc.org/islandora/object/fsu:6666/datastream/TN/view"
+  },
+  {
+    "sourceResource": {
+      "description": [
+        "Letter written by Count of Bourke to another, unknown count concerning the gentlemen and king of France. Most of the letter is illegible."
+      ],
+      "collection": {
+        "name": "French Revolution Collection on Camille Desmoulins, Lucile Duplessis, and Arthur Dillon, 1702-1876",
+        "host": "Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida.",
+        "_:id": "http://purl.fcla.edu/fsu/MSS_2011-0329"
+      },
+      "rights": {
+        "text": "Use of this item is provided for non-commercial, personal, educational, and research use only. Florida State University Libraries is providing access to these materials for educational and research purposes and makes no warranty with regard to their use for other purposes. The written permission of the copyright owners and/or other rights holders (such as holders of publicity and/or privacy rights) is required for distribution, reproduction, or other use of protected items beyond that allowed by fair use or other statutory exemptions (see Title 17, U.S.C.). For information about the copyright and reproduction rights for this item, please contact Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida: https://www.lib.fsu.edu/department/special-collections-archives.",
+        "@id": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      },
+      "title": "Letter from the Count of Bourke",
+      "identifier": {
+        "text": "MSS 20110329_b1_s3_i20",
+        "@id": "http://purl.flvc.org/fcla/dt/3180325"
+      },
+      "extent": "2 p.",
+      "publisher": "None",
+      "date": {
+        "begin": "1816-07-21",
+        "end": "1816-07-21",
+        "displayDate": "1816-07-21"
+      },
+      "type": "text",
+      "subject": [
+        {
+          "name": "Monarchy--France--History",
+          "@id": "http://id.loc.gov/authorities/subjects/sh2010101358"
+        }
+      ],
+      "alternative": [],
+      "genre": {
+        "name": "Letter"
+      },
+      "language": [
+        {
+          "name": "French"
+        }
+      ]
+    },
+    "dataProvider": "Florida State University Libraries",
+    "aggregatedCHO": "#sourceResource",
+    "provider": {
+      "name": "TO BE DETERMINED",
+      "@id": "DPLA provides?"
+    },
+    "@context": "http://api.dp.la/items/context",
+    "isShownAt": "http://purl.flvc.org/fcla/dt/3180325",
+    "preview": "http://fsu.digital.flvc.org/islandora/object/fsu:6665/datastream/TN/view"
+  },
+  {
+    "sourceResource": {
+      "description": [
+        {
+          "Summary": "Letter that is addressed to \"my good mama\" concerning the army. Most of the letter, including the signature, is illegible."
+        }
+      ],
+      "collection": {
+        "name": "French Revolution Collection on Camille Desmoulins, Lucile Duplessis, and Arthur Dillon, 1702-1876",
+        "host": "Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida.",
+        "_:id": "http://purl.fcla.edu/fsu/MSS_2011-0329"
+      },
+      "rights": {
+        "text": "Use of this item is provided for non-commercial, personal, educational, and research use only. Florida State University Libraries is providing access to these materials for educational and research purposes and makes no warranty with regard to their use for other purposes. The written permission of the copyright owners and/or other rights holders (such as holders of publicity and/or privacy rights) is required for distribution, reproduction, or other use of protected items beyond that allowed by fair use or other statutory exemptions (see Title 17, U.S.C.). For information about the copyright and reproduction rights for this item, please contact Special Collections & Archives, Florida State University Libraries, Tallahassee, Florida: https://www.lib.fsu.edu/department/special-collections-archives.",
+        "@id": "http://rightsstatements.org/vocab/NoC-US/1.0/"
+      },
+      "title": "My good mama letter",
+      "identifier": {
+        "text": "MSS 20110329_b1_s3_i25",
+        "@id": "http://purl.flvc.org/fcla/dt/3180327"
+      },
+      "extent": "2 p.",
+      "publisher": "None",
+      "date": {
+        "begin": "1813-07-19",
+        "end": "1813-07-19",
+        "displayDate": "1813-07-19"
+      },
+      "type": "text",
+      "subject": [
+        {
+          "name": "France--History--19th century",
+          "@id": "http://id.loc.gov/authorities/subjects/sh85051396"
+        }
+      ],
+      "alternative": [],
+      "genre": {
+        "name": "Letter"
+      },
+      "language": [
+        {
+          "name": "French"
+        }
+      ]
+    },
+    "dataProvider": "Florida State University Libraries",
+    "aggregatedCHO": "#sourceResource",
+    "provider": {
+      "name": "TO BE DETERMINED",
+      "@id": "DPLA provides?"
+    },
+    "@context": "http://api.dp.la/items/context",
+    "isShownAt": "http://purl.flvc.org/fcla/dt/3180327",
+    "preview": "http://fsu.digital.flvc.org/islandora/object/fsu:6667/datastream/TN/view"
+  }
+]

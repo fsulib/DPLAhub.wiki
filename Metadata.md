@@ -14,6 +14,10 @@
 ###Florida
 * [FSU MODS to MAPv4](https://docs.google.com/spreadsheets/d/1kttxc1pkgKNv3zrkrjm3dI4Z-Elz2NwC_Gy9rueoNaM/edit?usp=sharing)
 * [UMiami to MAPv4](https://docs.google.com/spreadsheets/d/1bRNgRqKMQ58GVLYfONjd8zS0D2mSVJ8YTYkR1uJF4CQ/edit#gid=0)
+* [FlaLD working repo](https://github.com/mrmiguez/jsonld)
+* [Sample FSU JSON-LD](https://github.com/fsulib/DPLAhub/wiki/fsu_nap01-1.json)
+* [Sample UM JSON-LD](https://github.com/fsulib/DPLAhub/wiki/um_um-1.json)
+* [Sample FIU JSON-LD](http://example.org)
 
 ###Github repos
 * [NC Digital Heritage Center](https://github.com/ncdhc)
