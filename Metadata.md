@@ -1,5 +1,8 @@
 #Florida DPLA Metadata Working Group
 
+##Panning
+* [Metadata Roadmap](https://docs.google.com/spreadsheets/d/1pYo0AaBjnxFA3_ayXfGYpctId2g8sER6Q9t1jDuYg60/edit?usp=sharing)
+
 ##Resources
 
 ###DPLA
