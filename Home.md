@@ -1,16 +1,16 @@
-#FSU DPLA HUB
+# FSU DPLA HUB
 [DPLA application](http://bit.ly/DPLA-Service-Hub-App-201502)
 [Florida DPLA Network Application Draft](https://docs.google.com/document/d/1Ag7doHTtsfRZ4ztmQ-0U_1DAFonLKsCXMm1sqY565jU/edit#)
 
-##FL DPLA
-###Service hub application categories
-####Staffing
-####Governence
-####Partnership
-####Technology
+## FL DPLA
+### Service hub application categories
+#### Staffing
+#### Governence
+#### Partnership
+#### Technology
 * [REPOX investigations](https://github.com/fsulib/DPLAhub/wiki/REPOXinvestigations)
 
-####[Metadata](https://github.com/fsulib/DPLAhub/wiki/Metadata)
+#### [Metadata](https://github.com/fsulib/DPLAhub/wiki/Metadata)
 * [Resources](https://github.com/fsulib/DPLAhub/wiki/Metadata#resources)
 * [Meetings](https://github.com/fsulib/DPLAhub/wiki/Metadata#meetings)
 
