@@ -14,11 +14,11 @@
 * [Resources](https://github.com/fsulib/DPLAhub/wiki/Metadata#resources)
 * [Meetings](https://github.com/fsulib/DPLAhub/wiki/Metadata#meetings)
 
-####Content
-####Service and outreach
+#### Content
+#### Service and outreach
 
-###Planning Meetings
-####Meeting Agendas
+### Planning Meetings
+#### Meeting Agendas
 * [2016-04-19](https://github.com/fsulib/DPLAhub/wiki/2016-04-19-Agenda)
 * [2016-05-13](https://github.com/fsulib/DPLAhub/wiki/2016-05-13-Agenda)
 * [2016-05-19](https://github.com/fsulib/DPLAhub/wiki/2016-05-19-Agenda)
@@ -26,7 +26,7 @@
 * [2016-06-09](https://github.com/fsulib/DPLAhub/wiki/2016-06-09-Agenda)
 * [2016-06-30](https://github.com/fsulib/DPLAhub/wiki/2016-06-30-Agenda)
 
-####Meeting Notes
+#### Meeting Notes
 * [2016-04-19](https://github.com/fsulib/DPLAhub/wiki/2016-04-19-Notes)
 * [2016-05-13](https://github.com/fsulib/DPLAhub/wiki/2016-05-13-Notes)
 * [2016-05-19](https://github.com/fsulib/DPLAhub/wiki/2016-05-19-Notes)
@@ -34,7 +34,7 @@
 * [2016-06-09](https://github.com/fsulib/DPLAhub/wiki/2016-06-09-Notes)
 * [2016-06-30](https://github.com/fsulib/DPLAhub/wiki/2016-06-30-Notes)
 
-##Documentation
+## Documentation
 * [Metadata Aggregation Technology Survey](https://github.com/fsulib/DPLAhub/wiki/AggregatorTechReview)
 * [REPOX investigations](https://github.com/fsulib/DPLAhub/wiki/REPOXinvestigations)
 * [FSU answers for DPLA application](https://github.com/fsulib/DPLAhub/wiki/DPLAanswersfromFSU)
