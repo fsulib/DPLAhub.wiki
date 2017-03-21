@@ -1,6 +1,6 @@
 ### Metadata 2017-04 Agenda
 
-### Metadata Tech update
+#### Metadata Tech update
 * FSU, UM, & FIU transformations done
   - Samples [here](https://github.com/fsulib/DPLAhub/wiki/Metadata#florida)
   - Some remaining exceptions getting passed & loggged
