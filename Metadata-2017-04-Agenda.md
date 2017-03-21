@@ -4,7 +4,7 @@
 * FSU, UM, & FIU transformations done
   - Samples [here](https://github.com/fsulib/DPLAhub/wiki/Metadata#florida)
   - Some remaining exceptions getting passed & loggged
-    - mostly due to empty XML elements `<dc:subject/>`
+    - mostly due to empty XML elements i.e. `<dc:subject/>`
 * Next: top-level script to tie individual scripts together
 * Future:
   - More consistent error-handling & logging
