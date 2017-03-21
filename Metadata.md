@@ -34,4 +34,5 @@
 * [Europeana REPOX User Manual](http://www.europeanaconnect.eu/documents/01a_Europeana_OAI_PMH_APPENDIX_User%20Manual.pdf)
 
 ## Meetings
+* [Agenda 2017-04](https://github.com/fsulib/DPLAhub/wiki/Metadata-2017-04-Agenda)
 * [2016-12-13](https://github.com/fsulib/DPLAhub/wiki/MDWG2016-12-13)
