@@ -1,7 +1,7 @@
 ### Metadata 2017-04 Agenda
 
 #### Metadata Tech update
-![Tech Stream](https://github.com/fsulib/DPLAhub/wiki/FL-DPLA_tech.png width="480")
+![Tech Stream](https://github.com/fsulib/DPLAhub/wiki/FL-DPLA_tech.png){:width="480px"}
 * FSU, UM, & FIU transformations done
   - Samples [here](https://github.com/fsulib/DPLAhub/wiki/Metadata#florida)
   - Some remaining exceptions getting passed & loggged
