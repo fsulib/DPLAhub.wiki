@@ -17,7 +17,7 @@
   - _needed for aggregation.preview_
 * FIU duped `dc:publisher` elems
   ```xml
-         <dc:subject>Alligators--Florida--Everglades.</dc:subject>
+        <dc:subject>Alligators--Florida--Everglades.</dc:subject>
         <dc:publisher>Miami, Florida: J.N. Chamberlain</dc:publisher>
         <dc:publisher>Miami, Florida: J.N. Chamberlain</dc:publisher>
         <dc:rights>Please contact the owning institution for licensing and permissions. It is the users responsibility to ensure use does not violate any third party rights.</dc:rights>
