@@ -17,18 +17,18 @@
   - _needed for aggregation.preview_
 * FIU duped `dc:publisher` elems
   ```xml
-        <dc:subject>Alligators--Florida--Everglades.</dc:subject>
-        <dc:publisher>Miami, Florida: J.N. Chamberlain</dc:publisher>
-        <dc:publisher>Miami, Florida: J.N. Chamberlain</dc:publisher>
-        <dc:rights>Please contact the owning institution for licensing and permissions. It is the users responsibility to ensure use does not violate any third party rights.</dc:rights>
-        <dc:identifier>http://dpanther.fiu.edu/dpService/dpPurlService/purl/FI07050832/00001</dc:identifier>
+  <dc:subject>Alligators--Florida--Everglades.</dc:subject>
+  <dc:publisher>Miami, Florida: J.N. Chamberlain</dc:publisher>
+  <dc:publisher>Miami, Florida: J.N. Chamberlain</dc:publisher>
+  <dc:rights>Please contact the owning institution for licensing and permissions. It is the users responsibility to ensure use does not violate any third party rights.</dc:rights>
+  <dc:identifier>http://dpanther.fiu.edu/dpService/dpPurlService/purl/FI07050832/00001</dc:identifier>
   ```
   ```xml
-        <dc:coverage>Homestead (Fla.)</dc:coverage>
-        <dc:publisher>Chicago: CT Co.</dc:publisher>
-        <dc:publisher>Chicago: CT Co.</dc:publisher>
-        <dc:rights>Please contact the owning institution for licensing and permissions. It is the users responsibility to ensure use does not violate any third party rights.</dc:rights>
-        <dc:identifier>http://dpanther.fiu.edu/dpService/dpPurlService/purl/FI07050842/00001</dc:identifier>
+  <dc:coverage>Homestead (Fla.)</dc:coverage>
+  <dc:publisher>Chicago: CT Co.</dc:publisher>
+  <dc:publisher>Chicago: CT Co.</dc:publisher>
+  <dc:rights>Please contact the owning institution for licensing and permissions. It is the users responsibility to ensure use does not violate any third party rights.</dc:rights>
+  <dc:identifier>http://dpanther.fiu.edu/dpService/dpPurlService/purl/FI07050842/00001</dc:identifier>
   ```
 * Formalizing set names in repox
 
