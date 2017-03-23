@@ -22,6 +22,7 @@
 * [Sample FSU JSON-LD](https://github.com/fsulib/DPLAhub/wiki/fsu_nap01-1.json)
 * [Sample UM JSON-LD](https://github.com/fsulib/DPLAhub/wiki/um_um-1.json)
 * [Sample FIU JSON-LD](https://github.com/fsulib/DPLAhub/wiki/um_fiu-1.json)
+* [Sample combined JSON-LD](https://github.com/fsulib/DPLAhub/wiki/all-sample.json)
 
 ### Github repos
 * [NC Digital Heritage Center](https://github.com/ncdhc)
