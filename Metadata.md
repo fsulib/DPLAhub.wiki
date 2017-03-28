@@ -33,6 +33,8 @@
 
 ### Other
 * [Europeana REPOX User Manual](http://www.europeanaconnect.eu/documents/01a_Europeana_OAI_PMH_APPENDIX_User%20Manual.pdf)
+* [AWS S3 CLI reference](http://docs.aws.amazon.com/cli/latest/reference/s3/)
+* [Using High-Level s3 Commands with the AWS Command Line Interface](http://docs.aws.amazon.com/cli/latest/userguide/using-s3-commands.html)
 
 ## Meetings
 * [Agenda 2017-04](https://github.com/fsulib/DPLAhub/wiki/Metadata-2017-04-Agenda)
