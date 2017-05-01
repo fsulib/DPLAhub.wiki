@@ -1,4 +1,4 @@
-### Metadata 2017-04 Agenda
+### Metadata 2017-04-07 Agenda
 
 #### Metadata Tech update
 ![Tech Stream](https://github.com/fsulib/DPLAhub/wiki/FL-DPLA_tech.png)
@@ -38,6 +38,8 @@
   - FL-DPLA Metadata Requirements
   - Metadata remediation service
 
+
+***
 
 3 - Metadata remediation support pilot
 
