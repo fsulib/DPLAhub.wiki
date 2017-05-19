@@ -37,5 +37,5 @@
 * [Using High-Level s3 Commands with the AWS Command Line Interface](http://docs.aws.amazon.com/cli/latest/userguide/using-s3-commands.html)
 
 ## Meetings
-* [Agenda 2017-04](https://github.com/fsulib/DPLAhub/wiki/Metadata-2017-04-Agenda)
+* [Agenda 2017-04](https://github.com/fsulib/DPLAhub/wiki/Metadata-2017-04-07-Agenda)
 * [2016-12-13](https://github.com/fsulib/DPLAhub/wiki/MDWG2016-12-13)
