@@ -23,6 +23,7 @@
 * [Sample UM JSON-LD](https://github.com/fsulib/DPLAhub/wiki/um_um-1.json)
 * [Sample FIU JSON-LD](https://github.com/fsulib/DPLAhub/wiki/um_fiu-1.json)
 * [Sample combined JSON-LD](https://github.com/fsulib/DPLAhub/wiki/all-sample.json)
+* [UM Repox set inventory](https://docs.google.com/spreadsheets/d/1T2mDtSccyyjxljPOSqyhjghZ0wLsSd3WGVJE0UEYqkU/edit#gid=0)
 
 ### Github repos
 * [NC Digital Heritage Center](https://github.com/ncdhc)
