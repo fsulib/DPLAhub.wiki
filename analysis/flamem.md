@@ -1,6 +1,6 @@
 # Analysis of Florida Memory
 
-[Top values by element](https://github.com.fsulib/DPLAhub/wiki/analysis/flaMem.pdf)
+[Top values by element](https://github.com.fsulib/DPLAhub/wiki/flaMem.pdf)
 
 ## Individual Sets
 

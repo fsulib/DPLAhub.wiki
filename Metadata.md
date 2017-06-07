@@ -3,8 +3,8 @@
 ## In Process Activities
 * [Metadata Roadmap](https://docs.google.com/spreadsheets/d/1pYo0AaBjnxFA3_ayXfGYpctId2g8sER6Q9t1jDuYg60/edit?usp=sharing)
 * FL-DLPA metadata standards _coming soon_
-* [In Process Metadata Analaysis](https://github/fsulib/DPLAhub/wiki/analysis/inprocessMD.md)
-  * [Florida Memory](https:github.com/fsulib/DPLAhub/wiki/analysis/flamem.md)
+* [In Process Metadata Analaysis](https://github/fsulib/DPLAhub/wiki/inprocessMD.md)
+  * [Florida Memory](https:github.com/fsulib/DPLAhub/wiki/flamem.md)
 
 ## Resources
 
