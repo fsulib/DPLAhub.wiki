@@ -11,6 +11,7 @@
 * [REPOX investigations](https://github.com/fsulib/DPLAhub/wiki/REPOXinvestigations)
 
 #### [Metadata](https://github.com/fsulib/DPLAhub/wiki/Metadata)
+* [In Process Activities](https://github.com/fsulib/DPLAhub/wiki/Metadata#in_process_activities)
 * [Resources](https://github.com/fsulib/DPLAhub/wiki/Metadata#resources)
 * [Meetings](https://github.com/fsulib/DPLAhub/wiki/Metadata#meetings)
 
