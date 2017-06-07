@@ -6,8 +6,8 @@
 
 id|setname|size
 ---|---|---
-1|[Florida Folklife Collection](https://github.com/fsulib/DPLAhub/files/1058506/1.txt)|
-2|[Spanish Land Grants](https://github.com/fsulib/DPLAhub/files/1058507/2.txt)|
+1|[Florida Folklife Collection](https://gist.github.com/mrmiguez/e15dc98a8688fc062c37cefdefa3c37c)|650
+2|[Spanish Land Grants](https://gist.github.com/mrmiguez/b22d8524687df6b5bd7ca38e0cee169d)|932
 3|World War I Service Cards|
 4|Confederate Pension Applications|
 5|Florida's Early Constitutions|
@@ -16,7 +16,7 @@ id|setname|size
 8|Florida Broadsides|
 9|WPA Stories|
 10|Physician's Journal|
-11|[Florida Photographic Collection](https://github.com/fsulib/DPLAhub/files/1058510/11.txt)|
+11|[Florida Photographic Collection](https://gist.github.com/mrmiguez/5df20ef7f5c6c65800a90b927ba1dd38)|197668
 13|Video|
 14|WPA Church Records|
 15|Jesup Diary|
