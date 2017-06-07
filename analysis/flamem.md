@@ -8,14 +8,14 @@ id|setname|size
 ---|---|---
 1|[Florida Folklife Collection](https://gist.github.com/mrmiguez/e15dc98a8688fc062c37cefdefa3c37c)|650
 2|[Spanish Land Grants](https://gist.github.com/mrmiguez/b22d8524687df6b5bd7ca38e0cee169d)|932
-3|World War I Service Cards|
-4|Confederate Pension Applications|
-5|Florida's Early Constitutions|
-6|Call and Brevard Family Papers|
-7|Kingsley Papers|
-8|Florida Broadsides|
-9|WPA Stories|
-10|Physician's Journal|
+3|[World War I Service Cards](https://gist.github.com/mrmiguez/d99859951527a0e7af8f4cedd7a2ec4a)|42412
+4|[Confederate Pension Applications](https://gist.github.com/mrmiguez/251774406629941db6eee146162bfca5)|12864
+5|[Florida's Early Constitutions](https://gist.github.com/mrmiguez/793f0c4786be74b9fd49d5dbe0841787)|6
+6|[Call and Brevard Family Papers](https://gist.github.com/mrmiguez/561630cf061c0720cda43e5708c3f43f)|740
+7|[Kingsley Papers](https://gist.github.com/mrmiguez/5da213899060717099d91f3241135a09)|3
+8|[Florida Broadsides](https://gist.github.com/mrmiguez/28469ff44ae03dc6e6d179990260c4bf)|534
+9|[WPA Stories](https://gist.github.com/mrmiguez/e44cdaec10ebc784f10e3015f232d380)|42
+10|[Physician's Journal](https://gist.github.com/mrmiguez/12b0c12c1d970b40e464c2a02a55deaf)|65
 11|[Florida Photographic Collection](https://gist.github.com/mrmiguez/5df20ef7f5c6c65800a90b927ba1dd38)|197668
 13|Video|
 14|WPA Church Records|
