@@ -1,3 +1,3 @@
 # In Process Metadata Analysis
 
-* [Florida Memory](https://github.com/fsulib/DPLAhub/wiki/flamem.md)
+* [Florida Memory](https://github.com/fsulib/DPLAhub/wiki/flamem)
