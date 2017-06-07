@@ -1,10 +1,11 @@
 # Analysis of Florida Memory
 
-[Top values by element](https://github.com.fsulib/DPLAhub/wiki/flaMem.pdf)
+[Top values by element](https://github.com/fsulib/DPLAhub/files/1058393/flaMem.pdf)
 
 ## Individual Sets
 
 id|setname|size
+---|---|---
 1|Florida Folklife Collection|
 2|Spanish Land Grants|
 3|World War I Service Cards|
