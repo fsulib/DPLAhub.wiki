@@ -16,6 +16,7 @@
 * API Documentation resources
   * [Object Structure](http://dp.la/info/developers/codex/responses/object-structure/)
   * [Field Reference](http://dp.la/info/developers/codex/responses/field-reference/)
+* [Contributing files with S3 and CyberDuck](https://digitalpubliclibraryofamerica.atlassian.net/wiki/display/TECH/Contributing+Metadata+Files+to+DPLA)
 
 ### Florida
 * [FSU MODS to MAPv4](https://docs.google.com/spreadsheets/d/1kttxc1pkgKNv3zrkrjm3dI4Z-Elz2NwC_Gy9rueoNaM/edit?usp=sharing)
