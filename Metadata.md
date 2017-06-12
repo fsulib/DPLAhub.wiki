@@ -22,6 +22,7 @@
 * [FSU MODS to MAPv4](https://docs.google.com/spreadsheets/d/1kttxc1pkgKNv3zrkrjm3dI4Z-Elz2NwC_Gy9rueoNaM/edit?usp=sharing)
 * [UMiami to MAPv4](https://docs.google.com/spreadsheets/d/1bRNgRqKMQ58GVLYfONjd8zS0D2mSVJ8YTYkR1uJF4CQ/edit#gid=0)
 * [FIU to MAPv4](https://docs.google.com/spreadsheets/d/1URfObqngg1P4bkrNv9ANGinUzwi2SoW24G6k9O9yeJY/edit?usp=sharing)
+* [FL-Metadata working Folder](https://drive.google.com/drive/folders/0B4VCRlL8S2g0dUZmYVd2bmJ4TDQ?usp=sharing)
 * [FlaLD working repo](https://github.com/mrmiguez/jsonld)
 * [citrus repo](https://github.com/mrmiguez/citrus)
 * [Sample FSU JSON-LD](https://github.com/fsulib/DPLAhub/wiki/fsu_nap01-1.json)
